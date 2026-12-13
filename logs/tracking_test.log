@@ -1,0 +1,890 @@
+Camera opened successfully
+Resolution: 640 x 480
+Reported FPS: 30
+
+Initializing ORB-SLAM3...
+
+ORB-SLAM3 Copyright (C) 2017-2020 Carlos Campos, Richard Elvira, Juan J. Gómez, José M.M. Montiel and Juan D. Tardós, University of Zaragoza.
+ORB-SLAM2 Copyright (C) 2014-2016 Raúl Mur-Artal, José M.M. Montiel and Juan D. Tardós, University of Zaragoza.
+This program comes with ABSOLUTELY NO WARRANTY;
+This is free software, and you are welcome to redistribute it
+under certain conditions. See LICENSE.txt.
+
+Input sensor was set to: Monocular
+Loading settings from /home/hunter/robot_slam/config/Lenovo_Webcam.yaml
+	-Loaded camera 1
+Camera.newHeight optional parameter does not exist...
+Camera.newWidth optional parameter does not exist...
+	-Loaded image info
+	-Loaded ORB settings
+Viewer.imageViewScale optional parameter does not exist...
+	-Loaded viewer settings
+System.LoadAtlasFromFile optional parameter does not exist...
+System.SaveAtlasToFile optional parameter does not exist...
+	-Loaded Atlas settings
+System.thFarPoints optional parameter does not exist...
+	-Loaded misc parameters
+----------------------------------
+SLAM settings: 
+	-Camera 1 parameters (Pinhole): [ 477.36 477.03 336.405 229.953 ]
+	-Camera 1 distortion parameters: [  0.00339058 -0.0826489 0.00035751 -0.00151147 0.0538212 ]
+	-Original image size: [ 640 , 480 ]
+	-Current image size: [ 640 , 480 ]
+	-Sequence FPS: 30
+	-Features per image: 1000
+	-ORB scale factor: 1.2
+	-ORB number of scales: 8
+	-Initial FAST threshold: 20
+	-Min FAST threshold: 7
+
+
+Loading ORB Vocabulary. This could take a while...
+Vocabulary loaded!
+
+Initialization of Atlas from scratch 
+Creation of new map with id: 0
+Creation of new map with last KF id: 0
+Seq. Name: 
+There are 1 cameras in the atlas
+Camera 0 is pinhole
+ORB-SLAM3 initialized.
+Press Ctrl+C to stop.
+
+Starting the Viewer
+Frames: 30 | Processing FPS: 9.71 | Tracking state: 1
+Frames: 60 | Processing FPS: 10.85 | Tracking state: 1
+First KF:0; Map init KF:0
+New Map created with 94 points
+Frames: 90 | Processing FPS: 8.86 | Tracking state: 2
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Frames: 120 | Processing FPS: 15.27 | Tracking state: 3
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+Frames: 150 | Processing FPS: 15.59 | Tracking state: 2
+TRACK_REF_KF: Less than 15 matches!!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Frames: 180 | Processing FPS: 15.21 | Tracking state: 3
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Creation of new map with id: 1
+Stored map with ID: 0
+Creation of new map with last KF id: 22
+Frames: 210 | Processing FPS: 12.45 | Tracking state: 1
+Frames: 240 | Processing FPS: 15.43 | Tracking state: 1
+First KF:22; Map init KF:22
+New Map created with 215 points
+Frames: 270 | Processing FPS: 8.88 | Tracking state: 2
+Frames: 300 | Processing FPS: 16.29 | Tracking state: 2
+Frames: 330 | Processing FPS: 15.98 | Tracking state: 2
+Frames: 360 | Processing FPS: 16.16 | Tracking state: 2
+Frames: 390 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 420 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 450 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 480 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 510 | Processing FPS: 14.86 | Tracking state: 2
+Frames: 540 | Processing FPS: 15.01 | Tracking state: 2
+Frames: 570 | Processing FPS: 14.94 | Tracking state: 2
+TRACK_REF_KF: Less than 15 matches!!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+Frames: 600 | Processing FPS: 14.96 | Tracking state: 2
+Frames: 630 | Processing FPS: 14.93 | Tracking state: 2
+Frames: 660 | Processing FPS: 15.17 | Tracking state: 2
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Frames: 690 | Processing FPS: 16.78 | Tracking state: 3
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Creation of new map with id: 2
+Stored map with ID: 1
+Creation of new map with last KF id: 94
+Frames: 720 | Processing FPS: 14.93 | Tracking state: 1
+Frames: 750 | Processing FPS: 14.94 | Tracking state: 1
+Frames: 780 | Processing FPS: 16.89 | Tracking state: 1
+Frames: 810 | Processing FPS: 15.32 | Tracking state: 1
+Frames: 840 | Processing FPS: 14.94 | Tracking state: 1
+Frames: 870 | Processing FPS: 14.93 | Tracking state: 1
+Frames: 900 | Processing FPS: 14.96 | Tracking state: 1
+Frames: 930 | Processing FPS: 14.94 | Tracking state: 1
+Frames: 960 | Processing FPS: 14.93 | Tracking state: 1
+Frames: 990 | Processing FPS: 14.94 | Tracking state: 1
+Frames: 1020 | Processing FPS: 15.33 | Tracking state: 1
+First KF:94; Map init KF:94
+New Map created with 104 points
+Frames: 1050 | Processing FPS: 17.20 | Tracking state: 2
+Frames: 1080 | Processing FPS: 19.88 | Tracking state: 2
+Frames: 1110 | Processing FPS: 19.88 | Tracking state: 2
+Frames: 1140 | Processing FPS: 19.89 | Tracking state: 2
+Frames: 1170 | Processing FPS: 17.39 | Tracking state: 2
+*Merge detected
+Local Mapping STOP
+Change to map with id: 1
+Local Mapping RELEASE
+Local Mapping RELEASE
+Merge finished!
+Frames: 1200 | Processing FPS: 17.04 | Tracking state: 2
+Frames: 1230 | Processing FPS: 17.07 | Tracking state: 2
+TRACK_REF_KF: Less than 15 matches!!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+TRACK_REF_KF: Less than 15 matches!!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Frames: 1260 | Processing FPS: 18.25 | Tracking state: 3
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Frames: 1290 | Processing FPS: 19.88 | Tracking state: 3
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Creation of new map with id: 3
+Stored map with ID: 2
+Creation of new map with last KF id: 154
+Frames: 1320 | Processing FPS: 18.51 | Tracking state: 1
+Frames: 1350 | Processing FPS: 17.20 | Tracking state: 1
+Frames: 1380 | Processing FPS: 11.55 | Tracking state: 1
+Frames: 1410 | Processing FPS: 20.25 | Tracking state: 1
+Frames: 1440 | Processing FPS: 15.26 | Tracking state: 1
+Frames: 1470 | Processing FPS: 15.00 | Tracking state: 1
+First KF:154; Map init KF:154
+New Map created with 181 points
+Frames: 1500 | Processing FPS: 13.10 | Tracking state: 2
+Frames: 1530 | Processing FPS: 16.19 | Tracking state: 2
+Frames: 1560 | Processing FPS: 14.93 | Tracking state: 2
+TRACK_REF_KF: Less than 15 matches!!
+Fail to track local map!
+SYSTEM-> Reseting active map in monocular case
+LM: Active map reset recieved
+LM: Active map reset, waiting...
+LM: Reseting current map in Local Mapping...
+LM: End reseting Local Mapping...
+LM: Reset free the mutex
+LM: Active map reset, Done!!!
+mnFirstFrameId = 84
+mnInitialFrameId = 1298
+0 Frames set to lost
+Frames: 1590 | Processing FPS: 14.93 | Tracking state: 1
+Frames: 1620 | Processing FPS: 11.19 | Tracking state: 1
+Frames: 1650 | Processing FPS: 16.63 | Tracking state: 1
+Frames: 1680 | Processing FPS: 16.01 | Tracking state: 1
+First KF:197; Map init KF:154
+New Map created with 102 points
+TRACK_REF_KF: Less than 15 matches!!
+Fail to track local map!
+SYSTEM-> Reseting active map in monocular case
+LM: Active map reset recieved
+LM: Active map reset, waiting...
+LM: Reseting current map in Local Mapping...
+LM: End reseting Local Mapping...
+LM: Reset free the mutex
+LM: Active map reset, Done!!!
+mnFirstFrameId = 84
+mnInitialFrameId = 1580
+0 Frames set to lost
+Frames: 1710 | Processing FPS: 17.08 | Tracking state: 1
+Frames: 1740 | Processing FPS: 10.30 | Tracking state: 1
+First KF:209; Map init KF:197
+New Map created with 70 points
+Frames: 1770 | Processing FPS: 7.53 | Tracking state: 2
+Frames: 1800 | Processing FPS: 15.05 | Tracking state: 2
+Frames: 1830 | Processing FPS: 14.92 | Tracking state: 2
+Frames: 1860 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 1890 | Processing FPS: 14.96 | Tracking state: 2
+Frames: 1920 | Processing FPS: 15.29 | Tracking state: 2
+Frames: 1950 | Processing FPS: 17.08 | Tracking state: 2
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Frames: 1980 | Processing FPS: 18.25 | Tracking state: 3
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Frames: 2010 | Processing FPS: 19.89 | Tracking state: 3
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Creation of new map with id: 4
+Stored map with ID: 3
+Creation of new map with last KF id: 261
+Frames: 2040 | Processing FPS: 19.89 | Tracking state: 1
+Frames: 2070 | Processing FPS: 19.88 | Tracking state: 1
+Frames: 2100 | Processing FPS: 19.88 | Tracking state: 1
+Frames: 2130 | Processing FPS: 19.88 | Tracking state: 1
+First KF:261; Map init KF:261
+New Map created with 94 points
+Frames: 2160 | Processing FPS: 19.88 | Tracking state: 2
+Frames: 2190 | Processing FPS: 19.88 | Tracking state: 2
+Frames: 2220 | Processing FPS: 19.83 | Tracking state: 2
+Frames: 2250 | Processing FPS: 19.89 | Tracking state: 2
+Frames: 2280 | Processing FPS: 19.88 | Tracking state: 2
+Frames: 2310 | Processing FPS: 19.88 | Tracking state: 2
+Frames: 2340 | Processing FPS: 19.88 | Tracking state: 2
+Frames: 2370 | Processing FPS: 19.88 | Tracking state: 2
+Frames: 2400 | Processing FPS: 19.89 | Tracking state: 2
+Frames: 2430 | Processing FPS: 19.89 | Tracking state: 2
+Frames: 2460 | Processing FPS: 19.88 | Tracking state: 2
+Frames: 2490 | Processing FPS: 19.83 | Tracking state: 2
+Frames: 2520 | Processing FPS: 19.89 | Tracking state: 2
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Frames: 2550 | Processing FPS: 19.87 | Tracking state: 3
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Frames: 2580 | Processing FPS: 17.56 | Tracking state: 3
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Creation of new map with id: 5
+Stored map with ID: 4
+Creation of new map with last KF id: 438
+Frames: 2610 | Processing FPS: 19.89 | Tracking state: 1
+Frames: 2640 | Processing FPS: 19.88 | Tracking state: 1
+Frames: 2670 | Processing FPS: 19.89 | Tracking state: 1
+Frames: 2700 | Processing FPS: 19.83 | Tracking state: 1
+First KF:438; Map init KF:438
+New Map created with 88 points
+Frames: 2730 | Processing FPS: 17.72 | Tracking state: 2
+Frames: 2760 | Processing FPS: 17.08 | Tracking state: 2
+Frames: 2790 | Processing FPS: 17.04 | Tracking state: 2
+Frames: 2820 | Processing FPS: 17.08 | Tracking state: 2
+Frames: 2850 | Processing FPS: 17.04 | Tracking state: 2
+Frames: 2880 | Processing FPS: 17.06 | Tracking state: 2
+Frames: 2910 | Processing FPS: 17.06 | Tracking state: 2
+TRACK_REF_KF: Less than 15 matches!!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Frames: 2940 | Processing FPS: 15.58 | Tracking state: 3
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Frames: 2970 | Processing FPS: 14.94 | Tracking state: 3
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Creation of new map with id: 6
+Stored map with ID: 5
+Creation of new map with last KF id: 488
+Frames: 3000 | Processing FPS: 15.88 | Tracking state: 1
+Frames: 3030 | Processing FPS: 11.52 | Tracking state: 1
+First KF:488; Map init KF:488
+New Map created with 177 points
+Frames: 3060 | Processing FPS: 15.99 | Tracking state: 2
+Frames: 3090 | Processing FPS: 17.14 | Tracking state: 2
+Frames: 3120 | Processing FPS: 16.48 | Tracking state: 2
+Frames: 3150 | Processing FPS: 16.44 | Tracking state: 2
+Frames: 3180 | Processing FPS: 16.58 | Tracking state: 2
+Frames: 3210 | Processing FPS: 15.60 | Tracking state: 2
+Frames: 3240 | Processing FPS: 15.54 | Tracking state: 2
+Frames: 3270 | Processing FPS: 14.97 | Tracking state: 2
+Frames: 3300 | Processing FPS: 14.60 | Tracking state: 2
+Frames: 3330 | Processing FPS: 15.57 | Tracking state: 2
+Frames: 3360 | Processing FPS: 14.81 | Tracking state: 2
+Frames: 3390 | Processing FPS: 15.13 | Tracking state: 2
+Frames: 3420 | Processing FPS: 16.35 | Tracking state: 2
+Frames: 3450 | Processing FPS: 16.40 | Tracking state: 2
+Frames: 3480 | Processing FPS: 17.26 | Tracking state: 2
+Frames: 3510 | Processing FPS: 16.71 | Tracking state: 2
+Frames: 3540 | Processing FPS: 17.53 | Tracking state: 2
+Frames: 3570 | Processing FPS: 16.82 | Tracking state: 2
+Frames: 3600 | Processing FPS: 17.60 | Tracking state: 2
+Frames: 3630 | Processing FPS: 15.96 | Tracking state: 2
+Frames: 3660 | Processing FPS: 15.54 | Tracking state: 2
+Frames: 3690 | Processing FPS: 15.53 | Tracking state: 2
+Frames: 3720 | Processing FPS: 15.69 | Tracking state: 2
+Frames: 3750 | Processing FPS: 15.81 | Tracking state: 2
+Frames: 3780 | Processing FPS: 16.26 | Tracking state: 2
+Frames: 3810 | Processing FPS: 17.24 | Tracking state: 2
+Frames: 3840 | Processing FPS: 16.08 | Tracking state: 2
+Frames: 3870 | Processing FPS: 16.94 | Tracking state: 2
+Frames: 3900 | Processing FPS: 15.64 | Tracking state: 2
+Frames: 3930 | Processing FPS: 16.15 | Tracking state: 2
+Frames: 3960 | Processing FPS: 16.45 | Tracking state: 2
+Frames: 3990 | Processing FPS: 15.47 | Tracking state: 2
+Frames: 4020 | Processing FPS: 14.96 | Tracking state: 2
+Frames: 4050 | Processing FPS: 15.22 | Tracking state: 2
+Frames: 4080 | Processing FPS: 15.15 | Tracking state: 2
+Frames: 4110 | Processing FPS: 16.17 | Tracking state: 2
+Frames: 4140 | Processing FPS: 15.43 | Tracking state: 2
+Frames: 4170 | Processing FPS: 16.10 | Tracking state: 2
+Frames: 4200 | Processing FPS: 17.62 | Tracking state: 2
+Frames: 4230 | Processing FPS: 16.75 | Tracking state: 2
+Frames: 4260 | Processing FPS: 15.81 | Tracking state: 2
+Frames: 4290 | Processing FPS: 14.93 | Tracking state: 2
+Frames: 4320 | Processing FPS: 14.93 | Tracking state: 2
+Frames: 4350 | Processing FPS: 14.93 | Tracking state: 2
+Frames: 4380 | Processing FPS: 14.97 | Tracking state: 2
+Frames: 4410 | Processing FPS: 14.91 | Tracking state: 2
+Frames: 4440 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 4470 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 4500 | Processing FPS: 16.10 | Tracking state: 2
+Frames: 4530 | Processing FPS: 16.81 | Tracking state: 2
+Frames: 4560 | Processing FPS: 16.56 | Tracking state: 2
+Frames: 4590 | Processing FPS: 17.16 | Tracking state: 2
+Frames: 4620 | Processing FPS: 16.06 | Tracking state: 2
+Frames: 4650 | Processing FPS: 16.44 | Tracking state: 2
+Frames: 4680 | Processing FPS: 16.73 | Tracking state: 2
+Frames: 4710 | Processing FPS: 14.93 | Tracking state: 2
+Frames: 4740 | Processing FPS: 15.39 | Tracking state: 2
+Frames: 4770 | Processing FPS: 14.96 | Tracking state: 2
+Frames: 4800 | Processing FPS: 15.80 | Tracking state: 2
+Frames: 4830 | Processing FPS: 15.32 | Tracking state: 2
+Frames: 4860 | Processing FPS: 15.30 | Tracking state: 2
+Frames: 4890 | Processing FPS: 16.44 | Tracking state: 2
+Frames: 4920 | Processing FPS: 15.97 | Tracking state: 2
+Frames: 4950 | Processing FPS: 16.86 | Tracking state: 2
+Frames: 4980 | Processing FPS: 16.78 | Tracking state: 2
+Frames: 5010 | Processing FPS: 16.45 | Tracking state: 2
+Frames: 5040 | Processing FPS: 16.69 | Tracking state: 2
+Frames: 5070 | Processing FPS: 18.43 | Tracking state: 2
+Frames: 5100 | Processing FPS: 18.15 | Tracking state: 2
+Frames: 5130 | Processing FPS: 17.49 | Tracking state: 2
+Frames: 5160 | Processing FPS: 16.88 | Tracking state: 2
+Frames: 5190 | Processing FPS: 16.27 | Tracking state: 2
+Frames: 5220 | Processing FPS: 14.93 | Tracking state: 2
+Frames: 5250 | Processing FPS: 14.96 | Tracking state: 2
+Frames: 5280 | Processing FPS: 14.88 | Tracking state: 2
+Frames: 5310 | Processing FPS: 16.23 | Tracking state: 2
+Frames: 5340 | Processing FPS: 16.64 | Tracking state: 2
+Frames: 5370 | Processing FPS: 17.35 | Tracking state: 2
+Frames: 5400 | Processing FPS: 15.76 | Tracking state: 2
+Frames: 5430 | Processing FPS: 15.73 | Tracking state: 2
+Frames: 5460 | Processing FPS: 16.74 | Tracking state: 2
+Frames: 5490 | Processing FPS: 17.42 | Tracking state: 2
+Frames: 5520 | Processing FPS: 17.86 | Tracking state: 2
+Frames: 5550 | Processing FPS: 16.83 | Tracking state: 2
+Frames: 5580 | Processing FPS: 17.10 | Tracking state: 2
+Frames: 5610 | Processing FPS: 16.47 | Tracking state: 2
+Frames: 5640 | Processing FPS: 16.41 | Tracking state: 2
+Frames: 5670 | Processing FPS: 15.85 | Tracking state: 2
+Frames: 5700 | Processing FPS: 17.36 | Tracking state: 2
+Frames: 5730 | Processing FPS: 19.10 | Tracking state: 2
+TRACK_REF_KF: Less than 15 matches!!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+TRACK_REF_KF: Less than 15 matches!!
+Fail to track local map!
+Relocalized!!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Frames: 5760 | Processing FPS: 24.19 | Tracking state: 3
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+TRACK_REF_KF: Less than 15 matches!!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+Frames: 5790 | Processing FPS: 22.60 | Tracking state: 2
+Frames: 5820 | Processing FPS: 18.11 | Tracking state: 2
+Frames: 5850 | Processing FPS: 15.00 | Tracking state: 2
+Frames: 5880 | Processing FPS: 15.92 | Tracking state: 2
+Frames: 5910 | Processing FPS: 15.98 | Tracking state: 2
+Frames: 5940 | Processing FPS: 17.37 | Tracking state: 2
+Frames: 5970 | Processing FPS: 17.07 | Tracking state: 2
+Frames: 6000 | Processing FPS: 20.47 | Tracking state: 2
+Frames: 6030 | Processing FPS: 18.36 | Tracking state: 2
+Frames: 6060 | Processing FPS: 16.99 | Tracking state: 2
+Frames: 6090 | Processing FPS: 17.56 | Tracking state: 2
+Frames: 6120 | Processing FPS: 20.47 | Tracking state: 2
+Frames: 6150 | Processing FPS: 16.41 | Tracking state: 2
+Frames: 6180 | Processing FPS: 14.96 | Tracking state: 2
+Frames: 6210 | Processing FPS: 14.99 | Tracking state: 2
+Frames: 6240 | Processing FPS: 14.95 | Tracking state: 2
+TRACK_REF_KF: Less than 15 matches!!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Frames: 6270 | Processing FPS: 14.95 | Tracking state: 3
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+TRACK_REF_KF: Less than 15 matches!!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Frames: 6300 | Processing FPS: 14.95 | Tracking state: 3
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Frames: 6330 | Processing FPS: 14.96 | Tracking state: 3
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+Frames: 6360 | Processing FPS: 14.98 | Tracking state: 2
+Frames: 6390 | Processing FPS: 14.88 | Tracking state: 2
+Frames: 6420 | Processing FPS: 15.03 | Tracking state: 2
+TRACK_REF_KF: Less than 15 matches!!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Frames: 6450 | Processing FPS: 14.95 | Tracking state: 3
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+Frames: 6480 | Processing FPS: 14.98 | Tracking state: 2
+Frames: 6510 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 6540 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 6570 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 6600 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 6630 | Processing FPS: 14.98 | Tracking state: 2
+Frames: 6660 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 6690 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 6720 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 6750 | Processing FPS: 14.98 | Tracking state: 2
+Frames: 6780 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 6810 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 6840 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 6870 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 6900 | Processing FPS: 14.98 | Tracking state: 2
+Frames: 6930 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 6960 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 6990 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 7020 | Processing FPS: 14.98 | Tracking state: 2
+Frames: 7050 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 7080 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 7110 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 7140 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 7170 | Processing FPS: 14.97 | Tracking state: 2
+Frames: 7200 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 7230 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 7260 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 7290 | Processing FPS: 14.97 | Tracking state: 2
+Frames: 7320 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 7350 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 7380 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 7410 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 7440 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 7470 | Processing FPS: 14.97 | Tracking state: 2
+Frames: 7500 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 7530 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 7560 | Processing FPS: 14.97 | Tracking state: 2
+Frames: 7590 | Processing FPS: 14.93 | Tracking state: 2
+Frames: 7620 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 7650 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 7680 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 7710 | Processing FPS: 14.97 | Tracking state: 2
+Frames: 7740 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 7770 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 7800 | Processing FPS: 14.94 | Tracking state: 2

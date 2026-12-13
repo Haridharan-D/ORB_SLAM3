@@ -1,0 +1,173 @@
+Total images found: 53
+Excluded images: ['calib_11.jpg', 'calib_12.jpg', 'calib_13.jpg']
+Images in filtered dataset: 50
+
+=======================================================
+TEST A - ALL IMAGES
+=======================================================
+
+Valid images: 53
+
+Individual reprojection errors:
+calib_01.jpg: 0.3385 pixels
+calib_02.jpg: 1.1209 pixels
+calib_03.jpg: 0.2624 pixels
+calib_04.jpg: 0.4731 pixels
+calib_05.jpg: 0.1652 pixels
+calib_06.jpg: 0.1613 pixels
+calib_07.jpg: 1.8416 pixels
+calib_08.jpg: 0.2329 pixels
+calib_09.jpg: 0.2645 pixels
+calib_10.jpg: 0.5316 pixels
+calib_11.jpg: 3.2587 pixels
+calib_12.jpg: 5.0906 pixels
+calib_13.jpg: 4.3312 pixels
+calib_14.jpg: 0.9768 pixels
+calib_15.jpg: 0.2974 pixels
+calib_16.jpg: 0.4924 pixels
+calib_17.jpg: 1.2609 pixels
+calib_18.jpg: 0.2459 pixels
+calib_19.jpg: 0.2751 pixels
+calib_20.jpg: 0.8018 pixels
+calib_21.jpg: 0.3916 pixels
+calib_22.jpg: 0.1595 pixels
+calib_23.jpg: 0.2033 pixels
+calib_24.jpg: 0.1486 pixels
+calib_25.jpg: 0.1811 pixels
+calib_26.jpg: 0.1498 pixels
+calib_27.jpg: 0.2097 pixels
+calib_28.jpg: 0.7415 pixels
+calib_29.jpg: 0.4383 pixels
+calib_30.jpg: 0.2690 pixels
+calib_31.jpg: 0.7421 pixels
+calib_32.jpg: 0.1616 pixels
+calib_33.jpg: 0.3564 pixels
+calib_34.jpg: 0.1679 pixels
+calib_35.jpg: 0.7973 pixels
+calib_36.jpg: 0.1470 pixels
+calib_37.jpg: 0.2882 pixels
+calib_38.jpg: 0.1937 pixels
+calib_39.jpg: 0.2217 pixels
+calib_40.jpg: 0.1653 pixels
+calib_41.jpg: 0.3165 pixels
+calib_42.jpg: 0.3238 pixels
+calib_43.jpg: 0.3046 pixels
+calib_44.jpg: 0.1545 pixels
+calib_45.jpg: 0.2509 pixels
+calib_46.jpg: 0.3300 pixels
+calib_47.jpg: 0.1782 pixels
+calib_48.jpg: 0.1474 pixels
+calib_49.jpg: 0.1951 pixels
+calib_50.jpg: 0.1905 pixels
+calib_51.jpg: 0.2612 pixels
+calib_52.jpg: 0.2000 pixels
+calib_53.jpg: 0.2012 pixels
+
+Camera matrix:
+[[476.98975812   0.         336.67411501]
+ [  0.         476.69438519 229.5970918 ]
+ [  0.           0.           1.        ]]
+
+Distortion coefficients:
+[[ 0.00040847 -0.07376982  0.0002316  -0.00142009  0.04565203]]
+
+RMS error: 1.1324889140042989
+Mean reprojection error: 0.5964204863206394 pixels
+Minimum error: 0.14702895992197818 pixels
+Maximum error: 5.090585976953336 pixels
+
+=======================================================
+TEST B - WITHOUT IMAGES 11, 12, 13
+=======================================================
+
+Valid images: 50
+
+Individual reprojection errors:
+calib_01.jpg: 0.3398 pixels
+calib_02.jpg: 1.1190 pixels
+calib_03.jpg: 0.2636 pixels
+calib_04.jpg: 0.4734 pixels
+calib_05.jpg: 0.1650 pixels
+calib_06.jpg: 0.1608 pixels
+calib_07.jpg: 1.8409 pixels
+calib_08.jpg: 0.2326 pixels
+calib_09.jpg: 0.2642 pixels
+calib_10.jpg: 0.5315 pixels
+calib_14.jpg: 0.9765 pixels
+calib_15.jpg: 0.2981 pixels
+calib_16.jpg: 0.4934 pixels
+calib_17.jpg: 1.2693 pixels
+calib_18.jpg: 0.2455 pixels
+calib_19.jpg: 0.2747 pixels
+calib_20.jpg: 0.8000 pixels
+calib_21.jpg: 0.3912 pixels
+calib_22.jpg: 0.1567 pixels
+calib_23.jpg: 0.2006 pixels
+calib_24.jpg: 0.1473 pixels
+calib_25.jpg: 0.1801 pixels
+calib_26.jpg: 0.1487 pixels
+calib_27.jpg: 0.2093 pixels
+calib_28.jpg: 0.7413 pixels
+calib_29.jpg: 0.4269 pixels
+calib_30.jpg: 0.2664 pixels
+calib_31.jpg: 0.7438 pixels
+calib_32.jpg: 0.1564 pixels
+calib_33.jpg: 0.3609 pixels
+calib_34.jpg: 0.1701 pixels
+calib_35.jpg: 0.8028 pixels
+calib_36.jpg: 0.1454 pixels
+calib_37.jpg: 0.2910 pixels
+calib_38.jpg: 0.1897 pixels
+calib_39.jpg: 0.2212 pixels
+calib_40.jpg: 0.1628 pixels
+calib_41.jpg: 0.3122 pixels
+calib_42.jpg: 0.3223 pixels
+calib_43.jpg: 0.3017 pixels
+calib_44.jpg: 0.1485 pixels
+calib_45.jpg: 0.2511 pixels
+calib_46.jpg: 0.3275 pixels
+calib_47.jpg: 0.1768 pixels
+calib_48.jpg: 0.1462 pixels
+calib_49.jpg: 0.1938 pixels
+calib_50.jpg: 0.1883 pixels
+calib_51.jpg: 0.2572 pixels
+calib_52.jpg: 0.1996 pixels
+calib_53.jpg: 0.1989 pixels
+
+Camera matrix:
+[[477.35955623   0.         336.40536553]
+ [  0.         477.03024992 229.95281562]
+ [  0.           0.           1.        ]]
+
+Distortion coefficients:
+[[ 0.00339058 -0.08264889  0.00035751 -0.00151147  0.05382116]]
+
+RMS error: 0.5035382573584212
+Mean reprojection error: 0.3776987975002837 pixels
+Minimum error: 0.1453679915275915 pixels
+Maximum error: 1.8409161144896797 pixels
+
+=======================================================
+FINAL COMPARISON
+=======================================================
+
+ TEST A - 53 images
+Image count: 53
+fx: 476.9897581192685
+fy: 476.6943851934319
+cx: 336.67411500549827
+cy: 229.59709179789093
+RMS: 1.1324889140042989
+Mean error: 0.5964204863206394
+
+ TEST B - filtered images
+Image count: 50
+fx: 477.3595562276694
+fy: 477.03024991550876
+cx: 336.4053655254396
+cy: 229.9528156183714
+RMS: 0.5035382573584212
+Mean error: 0.3776987975002837
+
+Comparison completed.
+Original calibration YAML was not modified.

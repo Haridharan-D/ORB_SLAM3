@@ -1,0 +1,124 @@
+======================================
+       CAMERA CALIBRATION
+======================================
+Images found: 45
+Detected: calib_01.jpg
+Detected: calib_02.jpg
+Detected: calib_03.jpg
+Detected: calib_04.jpg
+Detected: calib_05.jpg
+Detected: calib_06.jpg
+Detected: calib_07.jpg
+Detected: calib_08.jpg
+Detected: calib_09.jpg
+Detected: calib_10.jpg
+Detected: calib_11.jpg
+Detected: calib_12.jpg
+Detected: calib_13.jpg
+Detected: calib_14.jpg
+Detected: calib_15.jpg
+Detected: calib_16.jpg
+Detected: calib_17.jpg
+Detected: calib_18.jpg
+Detected: calib_19.jpg
+Detected: calib_20.jpg
+Detected: calib_21.jpg
+Detected: calib_22.jpg
+Detected: calib_23.jpg
+Detected: calib_24.jpg
+Detected: calib_25.jpg
+Detected: calib_26.jpg
+Detected: calib_27.jpg
+Detected: calib_28.jpg
+Detected: calib_29.jpg
+Detected: calib_30.jpg
+Detected: calib_31.jpg
+Detected: calib_32.jpg
+Detected: calib_33.jpg
+Detected: calib_34.jpg
+Detected: calib_35.jpg
+Detected: calib_36.jpg
+Detected: calib_37.jpg
+Detected: calib_38.jpg
+Detected: calib_39.jpg
+Detected: calib_40.jpg
+Detected: calib_41.jpg
+Detected: calib_42.jpg
+Detected: calib_43.jpg
+Detected: calib_44.jpg
+Detected: calib_45.jpg
+
+Valid images: 45
+
+Individual image reprojection errors:
+Image 01: 0.3374 pixels
+Image 02: 1.1264 pixels
+Image 03: 0.2563 pixels
+Image 04: 0.4718 pixels
+Image 05: 0.1761 pixels
+Image 06: 0.1721 pixels
+Image 07: 1.8570 pixels
+Image 08: 0.2349 pixels
+Image 09: 0.2664 pixels
+Image 10: 0.5319 pixels
+Image 11: 3.2586 pixels
+Image 12: 5.0903 pixels
+Image 13: 4.3306 pixels
+Image 14: 0.9770 pixels
+Image 15: 0.2763 pixels
+Image 16: 0.4906 pixels
+Image 17: 1.2221 pixels
+Image 18: 0.2414 pixels
+Image 19: 0.2761 pixels
+Image 20: 0.7996 pixels
+Image 21: 0.3877 pixels
+Image 22: 0.1460 pixels
+Image 23: 0.2043 pixels
+Image 24: 0.1564 pixels
+Image 25: 0.1842 pixels
+Image 26: 0.1502 pixels
+Image 27: 0.2101 pixels
+Image 28: 0.7312 pixels
+Image 29: 0.4646 pixels
+Image 30: 0.2922 pixels
+Image 31: 0.7335 pixels
+Image 32: 0.2267 pixels
+Image 33: 0.3373 pixels
+Image 34: 0.1624 pixels
+Image 35: 0.7432 pixels
+Image 36: 0.1579 pixels
+Image 37: 0.3271 pixels
+Image 38: 0.2076 pixels
+Image 39: 0.1889 pixels
+Image 40: 0.1599 pixels
+Image 41: 0.3468 pixels
+Image 42: 0.3436 pixels
+Image 43: 0.3372 pixels
+Image 44: 0.1615 pixels
+Image 45: 0.2383 pixels
+
+======================================
+       CALIBRATION RESULTS
+======================================
+Image resolution: (640, 480)
+Valid images: 45
+
+Camera Matrix:
+[[475.97906678   0.         337.16654909]
+ [  0.         476.04532967 228.98043484]
+ [  0.           0.           1.        ]]
+
+Distortion Coefficients:
+[[ 0.00181501 -0.07594762  0.00054267 -0.00132825  0.04575171]]
+
+RMS calibration error: 1.225098939224171
+Mean reprojection error: 0.6664788633098002 pixels
+Minimum reprojection error: 0.14603535689343555 pixels
+Maximum reprojection error: 5.090299487373828 pixels
+
+Calibration saved successfully:
+/home/hunter/robot_slam/calibration/camera_calibration.yaml
+
+======================================
+       CALIBRATION COMPLETE
+======================================

@@ -1,0 +1,3028 @@
+Camera opened successfully
+Resolution: 640 x 480
+Reported FPS: 30
+
+Initializing ORB-SLAM3...
+
+ORB-SLAM3 Copyright (C) 2017-2020 Carlos Campos, Richard Elvira, Juan J. Gómez, José M.M. Montiel and Juan D. Tardós, University of Zaragoza.
+ORB-SLAM2 Copyright (C) 2014-2016 Raúl Mur-Artal, José M.M. Montiel and Juan D. Tardós, University of Zaragoza.
+This program comes with ABSOLUTELY NO WARRANTY;
+This is free software, and you are welcome to redistribute it
+under certain conditions. See LICENSE.txt.
+
+Input sensor was set to: Monocular
+Loading settings from /home/hunter/robot_slam/config/Lenovo_Webcam.yaml
+	-Loaded camera 1
+Camera.newHeight optional parameter does not exist...
+Camera.newWidth optional parameter does not exist...
+	-Loaded image info
+	-Loaded ORB settings
+Viewer.imageViewScale optional parameter does not exist...
+	-Loaded viewer settings
+System.LoadAtlasFromFile optional parameter does not exist...
+System.SaveAtlasToFile optional parameter does not exist...
+	-Loaded Atlas settings
+System.thFarPoints optional parameter does not exist...
+	-Loaded misc parameters
+----------------------------------
+SLAM settings: 
+	-Camera 1 parameters (Pinhole): [ 477.36 477.03 336.405 229.953 ]
+	-Camera 1 distortion parameters: [  0.00339058 -0.0826489 0.00035751 -0.00151147 0.0538212 ]
+	-Original image size: [ 640 , 480 ]
+	-Current image size: [ 640 , 480 ]
+	-Sequence FPS: 30
+	-Features per image: 1000
+	-ORB scale factor: 1.2
+	-ORB number of scales: 8
+	-Initial FAST threshold: 20
+	-Min FAST threshold: 7
+
+
+Loading ORB Vocabulary. This could take a while...
+Vocabulary loaded!
+
+Initialization of Atlas from scratch 
+Creation of new map with id: 0
+Creation of new map with last KF id: 0
+Seq. Name: 
+There are 1 cameras in the atlas
+Camera 0 is pinhole
+ORB-SLAM3 initialized.
+Press Ctrl+C to stop.
+
+Starting the Viewer
+First KF:0; Map init KF:0
+New Map created with 264 points
+
+[STAGE2 FEATURE REPORT] Frame: 30
+Level 0: 1086 keypoints
+Level 1: 905 keypoints
+Level 2: 668 keypoints
+Level 3: 531 keypoints
+Level 4: 415 keypoints
+Level 5: 316 keypoints
+Level 6: 247 keypoints
+Level 7: 177 keypoints
+Total extracted keypoints: 4345
+Frames: 30 | Processing FPS: 6.75 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 60
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 60 | Processing FPS: 16.15 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 90
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 107 keypoints
+Level 5: 88 keypoints
+Level 6: 75 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1009
+Frames: 90 | Processing FPS: 16.51 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 120
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 120 | Processing FPS: 16.65 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 150
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1006
+Frames: 150 | Processing FPS: 15.49 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 180
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 75 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1006
+Frames: 180 | Processing FPS: 15.34 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 210
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1004
+Frames: 210 | Processing FPS: 15.90 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 240
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1008
+Frames: 240 | Processing FPS: 16.19 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 270
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 270 | Processing FPS: 15.41 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 300
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 300 | Processing FPS: 16.33 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 330
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 107 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 330 | Processing FPS: 17.87 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 360
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 360 | Processing FPS: 18.10 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 390
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1001
+Frames: 390 | Processing FPS: 18.22 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 420
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 420 | Processing FPS: 18.48 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 450
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 128 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 450 | Processing FPS: 17.13 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 480
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 107 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 480 | Processing FPS: 18.17 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 510
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 89 keypoints
+Level 6: 75 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1010
+Frames: 510 | Processing FPS: 18.22 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 540
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1003
+Frames: 540 | Processing FPS: 18.44 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 570
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1006
+Frames: 570 | Processing FPS: 18.45 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 600
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1007
+Frames: 600 | Processing FPS: 18.48 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 630
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 153 keypoints
+Level 3: 128 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1009
+Frames: 630 | Processing FPS: 18.80 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 660
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1000
+Frames: 660 | Processing FPS: 19.04 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 690
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 128 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1008
+Frames: 690 | Processing FPS: 15.79 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 720
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 128 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 720 | Processing FPS: 15.38 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 750
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1004
+Frames: 750 | Processing FPS: 15.63 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 780
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 75 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 780 | Processing FPS: 14.96 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 810
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1008
+Frames: 810 | Processing FPS: 14.55 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 840
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 128 keypoints
+Level 4: 105 keypoints
+Level 5: 89 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1008
+Frames: 840 | Processing FPS: 14.39 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 870
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 75 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1010
+Frames: 870 | Processing FPS: 14.39 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 900
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 153 keypoints
+Level 3: 128 keypoints
+Level 4: 107 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1009
+Frames: 900 | Processing FPS: 13.76 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 930
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1006
+Frames: 930 | Processing FPS: 14.99 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 960
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 107 keypoints
+Level 5: 89 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1007
+Frames: 960 | Processing FPS: 14.60 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 990
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1002
+Frames: 990 | Processing FPS: 14.79 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1020
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1002
+Frames: 1020 | Processing FPS: 16.09 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1050
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1002
+Frames: 1050 | Processing FPS: 16.79 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1080
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 128 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 1080 | Processing FPS: 18.46 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1110
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 1110 | Processing FPS: 19.13 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1140
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 89 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1003
+Frames: 1140 | Processing FPS: 17.18 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1170
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 89 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1009
+Frames: 1170 | Processing FPS: 14.41 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1200
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 75 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 1200 | Processing FPS: 15.07 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1230
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 75 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1009
+Frames: 1230 | Processing FPS: 14.08 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1260
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1008
+Frames: 1260 | Processing FPS: 13.75 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1290
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 1290 | Processing FPS: 13.74 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1320
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1008
+Frames: 1320 | Processing FPS: 14.33 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1350
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1000
+Frames: 1350 | Processing FPS: 15.37 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1380
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1006
+Frames: 1380 | Processing FPS: 14.49 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1410
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1006
+Frames: 1410 | Processing FPS: 15.93 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1440
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 1440 | Processing FPS: 15.41 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1470
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1006
+Frames: 1470 | Processing FPS: 14.18 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1500
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 1500 | Processing FPS: 15.04 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1530
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1006
+Frames: 1530 | Processing FPS: 16.07 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1560
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 1560 | Processing FPS: 15.42 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1590
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1001
+Frames: 1590 | Processing FPS: 14.28 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1620
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 1620 | Processing FPS: 14.48 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1650
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 89 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1006
+Frames: 1650 | Processing FPS: 16.80 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1680
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 1680 | Processing FPS: 14.58 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1710
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1001
+Frames: 1710 | Processing FPS: 13.62 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1740
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1007
+Frames: 1740 | Processing FPS: 13.68 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1770
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1004
+Frames: 1770 | Processing FPS: 14.06 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1800
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 128 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1008
+Frames: 1800 | Processing FPS: 15.80 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1830
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 1830 | Processing FPS: 15.18 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1860
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 75 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1007
+Frames: 1860 | Processing FPS: 14.56 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1890
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1007
+Frames: 1890 | Processing FPS: 14.14 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1920
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1006
+Frames: 1920 | Processing FPS: 14.31 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1950
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1006
+Frames: 1950 | Processing FPS: 14.12 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 1980
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 1980 | Processing FPS: 14.57 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2010
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 2010 | Processing FPS: 15.07 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2040
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1008
+Frames: 2040 | Processing FPS: 14.81 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2070
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1008
+Frames: 2070 | Processing FPS: 13.76 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2100
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 2100 | Processing FPS: 14.52 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2130
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1008
+Frames: 2130 | Processing FPS: 15.59 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2160
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1006
+Frames: 2160 | Processing FPS: 14.06 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2190
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 153 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1007
+Frames: 2190 | Processing FPS: 13.57 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2220
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 2220 | Processing FPS: 15.23 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2250
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 89 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1008
+Frames: 2250 | Processing FPS: 14.34 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2280
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 75 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1006
+Frames: 2280 | Processing FPS: 14.18 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2310
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1004
+Frames: 2310 | Processing FPS: 13.77 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2340
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1005
+Frames: 2340 | Processing FPS: 16.48 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2370
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 2370 | Processing FPS: 15.32 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2400
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 2400 | Processing FPS: 15.37 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2430
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 75 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1009
+Frames: 2430 | Processing FPS: 13.56 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2460
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 2460 | Processing FPS: 13.92 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2490
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 2490 | Processing FPS: 14.24 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2520
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 2520 | Processing FPS: 14.52 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2550
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1006
+Frames: 2550 | Processing FPS: 13.86 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2580
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 153 keypoints
+Level 3: 127 keypoints
+Level 4: 107 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1006
+Frames: 2580 | Processing FPS: 14.78 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2610
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 2610 | Processing FPS: 13.81 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2640
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 2640 | Processing FPS: 13.45 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2670
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1007
+Frames: 2670 | Processing FPS: 13.70 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2700
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1001
+Frames: 2700 | Processing FPS: 14.52 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2730
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 2730 | Processing FPS: 13.58 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2760
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 2760 | Processing FPS: 13.33 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2790
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 107 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1007
+Frames: 2790 | Processing FPS: 13.19 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2820
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 153 keypoints
+Level 3: 128 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 2820 | Processing FPS: 14.80 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2850
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 2850 | Processing FPS: 13.19 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2880
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 153 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 2880 | Processing FPS: 14.37 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2910
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 107 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1003
+Frames: 2910 | Processing FPS: 13.25 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2940
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 89 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 2940 | Processing FPS: 13.01 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 2970
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 107 keypoints
+Level 5: 89 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1008
+Frames: 2970 | Processing FPS: 12.58 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3000
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 3000 | Processing FPS: 13.93 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3030
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1004
+Frames: 3030 | Processing FPS: 15.21 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3060
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 89 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 3060 | Processing FPS: 16.65 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3090
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1003
+Frames: 3090 | Processing FPS: 18.35 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3120
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 153 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1007
+Frames: 3120 | Processing FPS: 16.99 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3150
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 89 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1006
+Frames: 3150 | Processing FPS: 16.08 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3180
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 89 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1008
+Frames: 3180 | Processing FPS: 16.03 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3210
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1001
+Frames: 3210 | Processing FPS: 16.79 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3240
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1002
+Frames: 3240 | Processing FPS: 15.68 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3270
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 3270 | Processing FPS: 15.92 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3300
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1001
+Frames: 3300 | Processing FPS: 16.22 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3330
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1004
+Frames: 3330 | Processing FPS: 15.69 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3360
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 3360 | Processing FPS: 15.59 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3390
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 3390 | Processing FPS: 15.00 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3420
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 3420 | Processing FPS: 13.80 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3450
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 3450 | Processing FPS: 13.77 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3480
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 89 keypoints
+Level 6: 75 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1008
+Frames: 3480 | Processing FPS: 13.50 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3510
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 3510 | Processing FPS: 13.92 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3540
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 128 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 3540 | Processing FPS: 13.17 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3570
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1001
+Frames: 3570 | Processing FPS: 12.43 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3600
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 3600 | Processing FPS: 13.35 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3630
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 3630 | Processing FPS: 13.16 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3660
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1004
+Frames: 3660 | Processing FPS: 12.79 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3690
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1007
+Frames: 3690 | Processing FPS: 12.38 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3720
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 3720 | Processing FPS: 12.84 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3750
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 128 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 75 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1006
+Frames: 3750 | Processing FPS: 14.36 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3780
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1003
+Frames: 3780 | Processing FPS: 14.54 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3810
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1003
+Frames: 3810 | Processing FPS: 14.44 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3840
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 3840 | Processing FPS: 14.93 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3870
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 89 keypoints
+Level 6: 75 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1006
+Frames: 3870 | Processing FPS: 13.75 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3900
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1005
+Frames: 3900 | Processing FPS: 15.06 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3930
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1007
+Frames: 3930 | Processing FPS: 14.52 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3960
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 3960 | Processing FPS: 14.66 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 3990
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1004
+Frames: 3990 | Processing FPS: 14.91 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4020
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 107 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1006
+Frames: 4020 | Processing FPS: 14.75 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4050
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 107 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 4050 | Processing FPS: 14.99 | Tracking state: 2
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+TRACK_REF_KF: Less than 15 matches!!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+
+[STAGE2 FEATURE REPORT] Frame: 4080
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 4080 | Processing FPS: 18.22 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4110
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 107 keypoints
+Level 5: 89 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1009
+Frames: 4110 | Processing FPS: 17.67 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4140
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1004
+Frames: 4140 | Processing FPS: 13.53 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4170
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 4170 | Processing FPS: 13.45 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4200
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1006
+Frames: 4200 | Processing FPS: 12.95 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4230
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 75 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1008
+Frames: 4230 | Processing FPS: 12.95 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4260
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 4260 | Processing FPS: 13.54 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4290
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1006
+Frames: 4290 | Processing FPS: 13.66 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4320
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1003
+Frames: 4320 | Processing FPS: 15.11 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4350
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1004
+Frames: 4350 | Processing FPS: 14.89 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4380
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 4380 | Processing FPS: 14.07 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4410
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 4410 | Processing FPS: 14.53 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4440
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 4440 | Processing FPS: 13.82 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4470
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 128 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 4470 | Processing FPS: 13.88 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4500
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 75 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 4500 | Processing FPS: 14.73 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4530
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 107 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 4530 | Processing FPS: 13.99 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4560
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1004
+Frames: 4560 | Processing FPS: 13.53 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4590
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 4590 | Processing FPS: 14.23 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4620
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 4620 | Processing FPS: 13.60 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4650
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 153 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 89 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1009
+Frames: 4650 | Processing FPS: 14.37 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4680
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1006
+Frames: 4680 | Processing FPS: 13.82 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4710
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 4710 | Processing FPS: 15.08 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4740
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1008
+Frames: 4740 | Processing FPS: 13.49 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4770
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1004
+Frames: 4770 | Processing FPS: 14.45 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4800
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 4800 | Processing FPS: 14.78 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4830
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 75 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1007
+Frames: 4830 | Processing FPS: 13.87 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4860
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1007
+Frames: 4860 | Processing FPS: 13.89 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4890
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1002
+Frames: 4890 | Processing FPS: 13.74 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4920
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 4920 | Processing FPS: 13.15 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4950
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 4950 | Processing FPS: 14.26 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 4980
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 4980 | Processing FPS: 14.53 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5010
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1002
+Frames: 5010 | Processing FPS: 14.23 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5040
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 153 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1006
+Frames: 5040 | Processing FPS: 14.65 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5070
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1001
+Frames: 5070 | Processing FPS: 14.27 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5100
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 128 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1006
+Frames: 5100 | Processing FPS: 14.05 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5130
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1004
+Frames: 5130 | Processing FPS: 14.90 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5160
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 128 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1006
+Frames: 5160 | Processing FPS: 14.94 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5190
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 89 keypoints
+Level 6: 74 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1007
+Frames: 5190 | Processing FPS: 14.95 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5220
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 5220 | Processing FPS: 17.32 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5250
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1002
+Frames: 5250 | Processing FPS: 15.99 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5280
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1002
+Frames: 5280 | Processing FPS: 15.32 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5310
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1004
+Frames: 5310 | Processing FPS: 17.16 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5340
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 5340 | Processing FPS: 14.63 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5370
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 5370 | Processing FPS: 16.92 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5400
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 128 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1007
+Frames: 5400 | Processing FPS: 15.36 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5430
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 5430 | Processing FPS: 16.22 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5460
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1004
+Frames: 5460 | Processing FPS: 16.23 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5490
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1006
+Frames: 5490 | Processing FPS: 15.72 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5520
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 5520 | Processing FPS: 16.84 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5550
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 128 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1009
+Frames: 5550 | Processing FPS: 18.09 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5580
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 89 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1003
+Frames: 5580 | Processing FPS: 15.57 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5610
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 5610 | Processing FPS: 17.94 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5640
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1004
+Frames: 5640 | Processing FPS: 15.35 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5670
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1002
+Frames: 5670 | Processing FPS: 17.14 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5700
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1004
+Frames: 5700 | Processing FPS: 14.27 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5730
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 5730 | Processing FPS: 17.05 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5760
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1002
+Frames: 5760 | Processing FPS: 14.77 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5790
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1005
+Frames: 5790 | Processing FPS: 14.61 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5820
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 5820 | Processing FPS: 14.30 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5850
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 5850 | Processing FPS: 14.18 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5880
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 5880 | Processing FPS: 14.63 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5910
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 75 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1006
+Frames: 5910 | Processing FPS: 14.01 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5940
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 5940 | Processing FPS: 13.81 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 5970
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1002
+Frames: 5970 | Processing FPS: 14.47 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6000
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1001
+Frames: 6000 | Processing FPS: 14.06 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6030
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 75 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1006
+Frames: 6030 | Processing FPS: 14.80 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6060
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1009
+Frames: 6060 | Processing FPS: 13.72 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6090
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 6090 | Processing FPS: 14.65 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6120
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1006
+Frames: 6120 | Processing FPS: 13.98 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6150
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1001
+Frames: 6150 | Processing FPS: 14.39 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6180
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 75 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1003
+Frames: 6180 | Processing FPS: 14.01 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6210
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 6210 | Processing FPS: 14.51 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6240
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 89 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 6240 | Processing FPS: 15.65 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6270
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 153 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 75 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1006
+Frames: 6270 | Processing FPS: 14.23 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6300
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 6300 | Processing FPS: 14.28 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6330
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1007
+Frames: 6330 | Processing FPS: 15.35 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6360
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1006
+Frames: 6360 | Processing FPS: 14.70 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6390
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 89 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1008
+Frames: 6390 | Processing FPS: 14.87 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6420
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1004
+Frames: 6420 | Processing FPS: 14.76 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6450
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 6450 | Processing FPS: 13.57 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6480
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 6480 | Processing FPS: 13.36 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6510
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 89 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1006
+Frames: 6510 | Processing FPS: 13.04 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6540
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1004
+Frames: 6540 | Processing FPS: 13.02 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6570
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 128 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 6570 | Processing FPS: 12.79 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6600
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1002
+Frames: 6600 | Processing FPS: 14.64 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6630
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1006
+Frames: 6630 | Processing FPS: 15.17 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6660
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 6660 | Processing FPS: 14.40 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6690
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 6690 | Processing FPS: 13.22 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6720
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1002
+Frames: 6720 | Processing FPS: 13.54 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6750
+Level 0: 218 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1004
+Frames: 6750 | Processing FPS: 13.58 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6780
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 6780 | Processing FPS: 14.41 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6810
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 75 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1007
+Frames: 6810 | Processing FPS: 13.74 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6840
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 153 keypoints
+Level 3: 128 keypoints
+Level 4: 105 keypoints
+Level 5: 89 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1006
+Frames: 6840 | Processing FPS: 13.11 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6870
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1007
+Frames: 6870 | Processing FPS: 14.00 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6900
+Level 0: 219 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 6900 | Processing FPS: 14.11 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6930
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 6930 | Processing FPS: 14.03 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6960
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1006
+Frames: 6960 | Processing FPS: 13.47 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 6990
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 128 keypoints
+Level 4: 107 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1008
+Frames: 6990 | Processing FPS: 13.19 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 7020
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1005
+Frames: 7020 | Processing FPS: 14.25 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 7050
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1003
+Frames: 7050 | Processing FPS: 14.06 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 7080
+Level 0: 218 keypoints
+Level 1: 183 keypoints
+Level 2: 151 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 62 keypoints
+Total extracted keypoints: 1007
+Frames: 7080 | Processing FPS: 13.73 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 7110
+Level 0: 217 keypoints
+Level 1: 183 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1006
+Frames: 7110 | Processing FPS: 13.93 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 7140
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 88 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1008
+Frames: 7140 | Processing FPS: 14.74 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 7170
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1006
+Frames: 7170 | Processing FPS: 14.92 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 7200
+Level 0: 219 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1008
+Frames: 7200 | Processing FPS: 13.89 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 7230
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 153 keypoints
+Level 3: 127 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1007
+Frames: 7230 | Processing FPS: 13.57 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 7260
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 152 keypoints
+Level 3: 126 keypoints
+Level 4: 107 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1004
+Frames: 7260 | Processing FPS: 14.46 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 7290
+Level 0: 217 keypoints
+Level 1: 182 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 105 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 61 keypoints
+Total extracted keypoints: 1003
+Frames: 7290 | Processing FPS: 13.37 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 7320
+Level 0: 217 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 106 keypoints
+Level 5: 88 keypoints
+Level 6: 73 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1002
+Frames: 7320 | Processing FPS: 15.88 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 7350
+Level 0: 219 keypoints
+Level 1: 181 keypoints
+Level 2: 151 keypoints
+Level 3: 126 keypoints
+Level 4: 107 keypoints
+Level 5: 87 keypoints
+Level 6: 74 keypoints
+Level 7: 60 keypoints
+Total extracted keypoints: 1005
+Frames: 7350 | Processing FPS: 15.05 | Tracking state: 2
+
+[STAGE2 FEATURE REPORT] Frame: 7380
+Level 0: 218 keypoints
+Level 1: 182 keypoints
+Level 2: 152 keypoints
+Level 3: 128 keypoints
+Level 4: 106 keypoints
+Level 5: 87 keypoints
+Level 6: 73 keypoints
+Level 7: 61 keypoints
+Total extracted keypoin

@@ -1,0 +1,697 @@
+Camera opened successfully
+Resolution: 640 x 480
+Reported FPS: 30
+
+Initializing ORB-SLAM3...
+
+ORB-SLAM3 Copyright (C) 2017-2020 Carlos Campos, Richard Elvira, Juan J. Gómez, José M.M. Montiel and Juan D. Tardós, University of Zaragoza.
+ORB-SLAM2 Copyright (C) 2014-2016 Raúl Mur-Artal, José M.M. Montiel and Juan D. Tardós, University of Zaragoza.
+This program comes with ABSOLUTELY NO WARRANTY;
+This is free software, and you are welcome to redistribute it
+under certain conditions. See LICENSE.txt.
+
+Input sensor was set to: Monocular
+Loading settings from /home/hunter/robot_slam/config/Lenovo_Webcam.yaml
+	-Loaded camera 1
+Camera.newHeight optional parameter does not exist...
+Camera.newWidth optional parameter does not exist...
+	-Loaded image info
+	-Loaded ORB settings
+Viewer.imageViewScale optional parameter does not exist...
+	-Loaded viewer settings
+System.LoadAtlasFromFile optional parameter does not exist...
+System.SaveAtlasToFile optional parameter does not exist...
+	-Loaded Atlas settings
+System.thFarPoints optional parameter does not exist...
+	-Loaded misc parameters
+----------------------------------
+SLAM settings: 
+	-Camera 1 parameters (Pinhole): [ 477.36 477.03 336.405 229.953 ]
+	-Camera 1 distortion parameters: [  0.00339058 -0.0826489 0.00035751 -0.00151147 0.0538212 ]
+	-Original image size: [ 640 , 480 ]
+	-Current image size: [ 640 , 480 ]
+	-Sequence FPS: 30
+	-Features per image: 1000
+	-ORB scale factor: 1.2
+	-ORB number of scales: 8
+	-Initial FAST threshold: 20
+	-Min FAST threshold: 7
+
+
+Loading ORB Vocabulary. This could take a while...
+Vocabulary loaded!
+
+Initialization of Atlas from scratch 
+Creation of new map with id: 0
+Creation of new map with last KF id: 0
+Seq. Name: 
+There are 1 cameras in the atlas
+Camera 0 is pinhole
+ORB-SLAM3 initialized.
+Press Ctrl+C to stop.
+
+Starting the Viewer
+First KF:0; Map init KF:0
+New Map created with 359 points
+Fail to track local map!
+Relocalized!!
+Fail to track local map!
+Relocalized!!
+Frames: 30 | Processing FPS: 9.51 | Tracking state: 2
+Frames: 60 | Processing FPS: 17.27 | Tracking state: 2
+Frames: 90 | Processing FPS: 18.41 | Tracking state: 2
+Frames: 120 | Processing FPS: 17.80 | Tracking state: 2
+Frames: 150 | Processing FPS: 17.55 | Tracking state: 2
+Frames: 180 | Processing FPS: 17.55 | Tracking state: 2
+Frames: 210 | Processing FPS: 17.66 | Tracking state: 2
+Frames: 240 | Processing FPS: 17.60 | Tracking state: 2
+Frames: 270 | Processing FPS: 18.13 | Tracking state: 2
+Frames: 300 | Processing FPS: 17.45 | Tracking state: 2
+Frames: 330 | Processing FPS: 17.34 | Tracking state: 2
+Frames: 360 | Processing FPS: 17.67 | Tracking state: 2
+Frames: 390 | Processing FPS: 17.74 | Tracking state: 2
+Frames: 420 | Processing FPS: 17.52 | Tracking state: 2
+Frames: 450 | Processing FPS: 16.83 | Tracking state: 2
+Frames: 480 | Processing FPS: 16.09 | Tracking state: 2
+Frames: 510 | Processing FPS: 15.97 | Tracking state: 2
+Frames: 540 | Processing FPS: 16.15 | Tracking state: 2
+Frames: 570 | Processing FPS: 15.50 | Tracking state: 2
+Frames: 600 | Processing FPS: 15.07 | Tracking state: 2
+Frames: 630 | Processing FPS: 14.96 | Tracking state: 2
+Frames: 660 | Processing FPS: 14.98 | Tracking state: 2
+Frames: 690 | Processing FPS: 14.61 | Tracking state: 2
+Frames: 720 | Processing FPS: 14.51 | Tracking state: 2
+Frames: 750 | Processing FPS: 14.95 | Tracking state: 2
+Frames: 780 | Processing FPS: 14.10 | Tracking state: 2
+Frames: 810 | Processing FPS: 14.09 | Tracking state: 2
+Frames: 840 | Processing FPS: 13.80 | Tracking state: 2
+Frames: 870 | Processing FPS: 13.42 | Tracking state: 2
+Frames: 900 | Processing FPS: 13.78 | Tracking state: 2
+Frames: 930 | Processing FPS: 13.69 | Tracking state: 2
+Frames: 960 | Processing FPS: 13.33 | Tracking state: 2
+Frames: 990 | Processing FPS: 13.64 | Tracking state: 2
+Frames: 1020 | Processing FPS: 13.80 | Tracking state: 2
+Frames: 1050 | Processing FPS: 13.78 | Tracking state: 2
+Frames: 1080 | Processing FPS: 13.56 | Tracking state: 2
+Frames: 1110 | Processing FPS: 13.51 | Tracking state: 2
+Frames: 1140 | Processing FPS: 13.56 | Tracking state: 2
+Frames: 1170 | Processing FPS: 13.45 | Tracking state: 2
+Frames: 1200 | Processing FPS: 13.62 | Tracking state: 2
+Frames: 1230 | Processing FPS: 14.14 | Tracking state: 2
+Frames: 1260 | Processing FPS: 14.06 | Tracking state: 2
+Frames: 1290 | Processing FPS: 14.87 | Tracking state: 2
+Frames: 1320 | Processing FPS: 14.54 | Tracking state: 2
+Frames: 1350 | Processing FPS: 13.97 | Tracking state: 2
+Frames: 1380 | Processing FPS: 14.42 | Tracking state: 2
+Frames: 1410 | Processing FPS: 13.79 | Tracking state: 2
+Frames: 1440 | Processing FPS: 14.00 | Tracking state: 2
+Frames: 1470 | Processing FPS: 13.94 | Tracking state: 2
+Frames: 1500 | Processing FPS: 14.01 | Tracking state: 2
+Frames: 1530 | Processing FPS: 13.73 | Tracking state: 2
+Frames: 1560 | Processing FPS: 13.79 | Tracking state: 2
+Frames: 1590 | Processing FPS: 13.82 | Tracking state: 2
+Frames: 1620 | Processing FPS: 14.10 | Tracking state: 2
+Frames: 1650 | Processing FPS: 13.65 | Tracking state: 2
+Frames: 1680 | Processing FPS: 13.68 | Tracking state: 2
+Frames: 1710 | Processing FPS: 13.65 | Tracking state: 2
+Frames: 1740 | Processing FPS: 14.31 | Tracking state: 2
+Frames: 1770 | Processing FPS: 14.65 | Tracking state: 2
+Frames: 1800 | Processing FPS: 14.41 | Tracking state: 2
+Frames: 1830 | Processing FPS: 14.30 | Tracking state: 2
+Frames: 1860 | Processing FPS: 14.49 | Tracking state: 2
+Frames: 1890 | Processing FPS: 14.33 | Tracking state: 2
+Frames: 1920 | Processing FPS: 14.75 | Tracking state: 2
+Frames: 1950 | Processing FPS: 16.99 | Tracking state: 2
+Frames: 1980 | Processing FPS: 17.51 | Tracking state: 2
+TRACK_REF_KF: Less than 15 matches!!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+Frames: 2010 | Processing FPS: 15.68 | Tracking state: 2
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+Fail to track local map!
+Relocalized!!
+Frames: 2040 | Processing FPS: 17.13 | Tracking state: 2
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+Frames: 2070 | Processing FPS: 18.76 | Tracking state: 2
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Fail to track local map!
+Relocalized!!
+Frames: 2100 | Processing FPS: 19.83 | Tracking state: 2
+Frames: 2130 | Processing FPS: 16.92 | Tracking state: 2
+Frames: 2160 | Processing FPS: 16.48 | Tracking state: 2
+Frames: 2190 | Processing FPS: 17.75 | Tracking state: 2
+Frames: 2220 | Processing FPS: 18.52 | Tracking state: 2
+Frames: 2250 | Processing FPS: 19.42 | Tracking state: 2
+Frames: 2280 | Processing FPS: 17.72 | Tracking state: 2
+Frames: 2310 | Processing FPS: 19.39 | Tracking state: 2
+Frames: 2340 | Processing FPS: 20.22 | Tracking state: 2
+Frames: 2370 | Processing FPS: 20.06 | Tracking state: 2
+Frames: 2400 | Processing FPS: 20.05 | Tracking state: 2
+Frames: 2430 | Processing FPS: 19.92 | Tracking state: 2
+Frames: 2460 | Processing FPS: 20.12 | Tracking state: 2
+Frames: 2490 | Processing FPS: 19.54 | Tracking state: 2
+Frames: 2520 | Processing FPS: 19.17 | Tracking state: 2
+Frames: 2550 | Processing FPS: 20.00 | Tracking state: 2
+Frames: 2580 | Processing FPS: 20.10 | Tracking state: 2
+Frames: 2610 | Processing FPS: 20.02 | Tracking state: 2
+Frames: 2640 | Processing FPS: 19.88 | Tracking state: 2
+Frames: 2670 | Processing FPS: 20.14 | Tracking state: 2
+Frames: 2700 | Processing FPS: 19.90 | Tracking state: 2
+Frames: 2730 | Processing FPS: 19.48 | Tracking state: 2
+Frames: 2760 | Processing FPS: 19.36 | Tracking state: 2
+Frames: 2790 | Processing FPS: 19.21 | Tracking state: 2
+Frames: 2820 | Processing FPS: 19.35 | Tracking state: 2
+Frames: 2850 | Processing FPS: 19.30 | Tracking state: 2
+Frames: 2880 | Processing FPS: 19.32 | Tracking state: 2
+Frames: 2910 | Processing FPS: 19.29 | Tracking state: 2
+Frames: 2940 | Processing FPS: 19.25 | Tracking state: 2
+Frames: 2970 | Processing FPS: 19.25 | Tracking state: 2
+Frames: 3000 | Processing FPS: 19.23 | Tracking state: 2
+Frames: 3030 | Processing FPS: 19.31 | Tracking state: 2
+Frames: 3060 | Processing FPS: 19.15 | Tracking state: 2
+Frames: 3090 | Processing FPS: 19.48 | Tracking state: 2
+Frames: 3120 | Processing FPS: 19.90 | Tracking state: 2
+Frames: 3150 | Processing FPS: 19.95 | Tracking state: 2
+Frames: 3180 | Processing FPS: 20.05 | Tracking state: 2
+Frames: 3210 | Processing FPS: 20.00 | Tracking state: 2
+Frames: 3240 | Processing FPS: 19.98 | Tracking state: 2
+Frames: 3270 | Processing FPS: 19.76 | Tracking state: 2
+Frames: 3300 | Processing FPS: 20.22 | Tracking state: 2
+Frames: 3330 | Processing FPS: 20.02 | Tracking state: 2
+Frames: 3360 | Processing FPS: 20.13 | Tracking state: 2
+Frames: 3390 | Processing FPS: 19.90 | Tracking state: 2
+Frames: 3420 | Processing FPS: 19.85 | Tracking state: 2
+Frames: 3450 | Processing FPS: 20.12 | Tracking state: 2
+Frames: 3480 | Processing FPS: 19.82 | Tracking state: 2
+Frames: 3510 | Processing FPS: 17.98 | Tracking state: 2
+Frames: 3540 | Processing FPS: 19.72 | Tracking state: 2
+Frames: 3570 | Processing FPS: 18.19 | Tracking state: 2
+Frames: 3600 | Processing FPS: 19.42 | Tracking state: 2
+Frames: 3630 | Processing FPS: 19.39 | Tracking state: 2
+Frames: 3660 | Processing FPS: 21.38 | Tracking state: 2
+Frames: 3690 | Processing FPS: 19.81 | Tracking state: 2
+Frames: 3720 | Processing FPS: 19.15 | Tracking state: 2
+Frames: 3750 | Processing FPS: 20.77 | Tracking state: 2
+Frames: 3780 | Processing FPS: 19.56 | Tracking state: 2
+Frames: 3810 | Processing FPS: 21.19 | Tracking state: 2
+Frames: 3840 | Processing FPS: 20.33 | Tracking state: 2
+Frames: 3870 | Processing FPS: 19.01 | Tracking state: 2
+Frames: 3900 | Processing FPS: 20.12 | Tracking state: 2
+Frames: 3930 | Processing FPS: 20.36 | Tracking state: 2
+Frames: 3960 | Processing FPS: 19.99 | Tracking state: 2
+Frames: 3990 | Processing FPS: 20.21 | Tracking state: 2
+Frames: 4020 | Processing FPS: 19.58 | Tracking state: 2
+Frames: 4050 | Processing FPS: 19.38 | Tracking state: 2
+Frames: 4080 | Processing FPS: 19.47 | Tracking state: 2
+Frames: 4110 | Processing FPS: 19.36 | Tracking state: 2
+Frames: 4140 | Processing FPS: 19.32 | Tracking state: 2
+Frames: 4170 | Processing FPS: 19.42 | Tracking state: 2
+Frames: 4200 | Processing FPS: 19.45 | Tracking state: 2
+Frames: 4230 | Processing FPS: 19.44 | Tracking state: 2
+Frames: 4260 | Processing FPS: 19.45 | Tracking state: 2
+Frames: 4290 | Processing FPS: 19.37 | Tracking state: 2
+Frames: 4320 | Processing FPS: 18.43 | Tracking state: 2
+Frames: 4350 | Processing FPS: 19.32 | Tracking state: 2
+Frames: 4380 | Processing FPS: 19.57 | Tracking state: 2
+Frames: 4410 | Processing FPS: 19.50 | Tracking state: 2
+Frames: 4440 | Processing FPS: 19.50 | Tracking state: 2
+Frames: 4470 | Processing FPS: 19.49 | Tracking state: 2
+Frames: 4500 | Processing FPS: 19.57 | Tracking state: 2
+Frames: 4530 | Processing FPS: 19.67 | Tracking state: 2
+Frames: 4560 | Processing FPS: 19.53 | Tracking state: 2
+Frames: 4590 | Processing FPS: 19.50 | Tracking state: 2
+Frames: 4620 | Processing FPS: 19.47 | Tracking state: 2
+Frames: 4650 | Processing FPS: 19.56 | Tracking state: 2
+Frames: 4680 | Processing FPS: 19.48 | Tracking state: 2
+Frames: 4710 | Processing FPS: 19.43 | Tracking state: 2
+Frames: 4740 | Processing FPS: 18.62 | Tracking state: 2
+Frames: 4770 | Processing FPS: 19.52 | Tracking state: 2
+Frames: 4800 | Processing FPS: 19.62 | Tracking state: 2
+Frames: 4830 | Processing FPS: 19.54 | Tracking state: 2
+Frames: 4860 | Processing FPS: 19.48 | Tracking state: 2
+Frames: 4890 | Processing FPS: 19.59 | Tracking state: 2
+Frames: 4920 | Processing FPS: 19.53 | Tracking state: 2
+Frames: 4950 | Processing FPS: 19.60 | Tracking state: 2
+Frames: 4980 | Processing FPS: 19.47 | Tracking state: 2
+Frames: 5010 | Processing FPS: 19.65 | Tracking state: 2
+Frames: 5040 | Processing FPS: 19.45 | Tracking state: 2
+Frames: 5070 | Processing FPS: 19.58 | Tracking state: 2
+Frames: 5100 | Processing FPS: 19.60 | Tracking state: 2
+Frames: 5130 | Processing FPS: 19.42 | Tracking state: 2
+Frames: 5160 | Processing FPS: 19.45 | Tracking state: 2
+Frames: 5190 | Processing FPS: 19.47 | Tracking state: 2
+Frames: 5220 | Processing FPS: 19.53 | Tracking state: 2
+Frames: 5250 | Processing FPS: 18.99 | Tracking state: 2
+Frames: 5280 | Processing FPS: 19.39 | Tracking state: 2
+Frames: 5310 | Processing FPS: 19.15 | Tracking state: 2
+Frames: 5340 | Processing FPS: 19.48 | Tracking state: 2
+Frames: 5370 | Processing FPS: 17.39 | Tracking state: 2
+Frames: 5400 | Processing FPS: 15.22 | Tracking state: 2
+Frames: 5430 | Processing FPS: 17.44 | Tracking state: 2
+Frames: 5460 | Processing FPS: 17.54 | Tracking state: 2
+Frames: 5490 | Processing FPS: 17.11 | Tracking state: 2
+Frames: 5520 | Processing FPS: 15.15 | Tracking state: 2
+Frames: 5550 | Processing FPS: 14.29 | Tracking state: 2
+Frames: 5580 | Processing FPS: 14.94 | Tracking state: 2
+Frames: 5610 | Processing FPS: 16.43 | Tracking state: 2
+Frames: 5640 | Processing FPS: 16.83 | Tracking state: 2
+Frames: 5670 | Processing FPS: 17.01 | Tracking state: 2
+Frames: 5700 | Processing FPS: 17.10 | Tracking state: 2
+Frames: 5730 | Processing FPS: 17.09 | Tracking state: 2
+Frames: 5760 | Processing FPS: 17.13 | Tracking state: 2
+Frames: 5790 | Processing FPS: 17.07 | Tracking state: 2
+Frames: 5820 | Processing FPS: 17.04 | Tracking state: 2
+Frames: 5850 | Processing FPS: 17.16 | Tracking state: 2
+Frames: 5880 | Processing FPS: 15.80 | Tracking state: 2
+Frames: 5910 | Processing FPS: 17.08 | Tracking state: 2
+Frames: 5940 | Processing FPS: 17.20 | Tracking state: 2
+Frames: 5970 | Processing FPS: 17.17 | Tracking state: 2
+Frames: 6000 | Processing FPS: 17.28 | Tracking state: 2
+Frames: 6030 | Processing FPS: 17.16 | Tracking state: 2
+Frames: 6060 | Processing FPS: 17.25 | Tracking state: 2
+Frames: 6090 | Processing FPS: 16.59 | Tracking state: 2
+Frames: 6120 | Processing FPS: 16.54 | Tracking state: 2
+Frames: 6150 | Processing FPS: 16.58 | Tracking state: 2
+Frames: 6180 | Processing FPS: 16.44 | Tracking state: 2
+Frames: 6210 | Processing FPS: 16.51 | Tracking state: 2
+Frames: 6240 | Processing FPS: 16.61 | Tracking state: 2
+Frames: 6270 | Processing FPS: 16.55 | Tracking state: 2
+Frames: 6300 | Processing FPS: 16.59 | Tracking state: 2
+Frames: 6330 | Processing FPS: 17.15 | Tracking state: 2
+Frames: 6360 | Processing FPS: 17.10 | Tracking state: 2
+Frames: 6390 | Processing FPS: 17.08 | Tracking state: 2
+Frames: 6420 | Processing FPS: 17.03 | Tracking state: 2
+Frames: 6450 | Processing FPS: 17.05 | Tracking state: 2
+Frames: 6480 | Processing FPS: 16.99 | Tracking state: 2
+Frames: 6510 | Processing FPS: 17.16 | Tracking state: 2
+Frames: 6540 | Processing FPS: 17.07 | Tracking state: 2
+Frames: 6570 | Processing FPS: 17.21 | Tracking state: 2
+Frames: 6600 | Processing FPS: 17.12 | Tracking state: 2
+Frames: 6630 | Processing FPS: 17.13 | Tracking state: 2
+Frames: 6660 | Processing FPS: 17.13 | Tracking state: 2
+Frames: 6690 | Processing FPS: 17.15 | Tracking state: 2
+Frames: 6720 | Processing FPS: 17.03 | Tracking state: 2
+Frames: 6750 | Processing FPS: 17.01 | Tracking state: 2
+Frames: 6780 | Processing FPS: 17.13 | Tracking state: 2
+Frames: 6810 | Processing FPS: 17.04 | Tracking state: 2
+Frames: 6840 | Processing FPS: 17.08 | Tracking state: 2
+Frames: 6870 | Processing FPS: 17.08 | Tracking state: 2
+Frames: 6900 | Processing FPS: 17.16 | Tracking state: 2
+Frames: 6930 | Processing FPS: 16.16 | Tracking state: 2
+Frames: 6960 | Processing FPS: 16.20 | Tracking state: 2
+Frames: 6990 | Processing FPS: 17.05 | Tracking state: 2
+Frames: 7020 | Processing FPS: 16.98 | Tracking state: 2
+Frames: 7050 | Processing FPS: 17.03 | Tracking state: 2
+Frames: 7080 | Processing FPS: 17.05 | Tracking state: 2
+Frames: 7110 | Processing FPS: 17.05 | Tracking state: 2
+Frames: 7140 | Processing FPS: 17.03 | Tracking state: 2
+Frames: 7170 | Processing FPS: 17.10 | Tracking state: 2
+Frames: 7200 | Processing FPS: 17.07 | Tracking state: 2
+Frames: 7230 | Processing FPS: 16.95 | Tracking state: 2
+Frames: 7260 | Processing FPS: 16.90 | Tracking state: 2
+Frames: 7290 | Processing FPS: 16.88 | Tracking state: 2
+Frames: 7320 | Processing FPS: 16.95 | Tracking state: 2
+Frames: 7350 | Processing FPS: 16.96 | Tracking state: 2
+Frames: 7380 | Processing FPS: 17.04 | Tracking state: 2
+Frames: 7410 | Processing FPS: 16.99 | Tracking state: 2
+Frames: 7440 | Processing FPS: 17.01 | Tracking state: 2
+Frames: 7470 | Processing FPS: 16.98 | Tracking state: 2
+Frames: 7500 | Processing FPS: 16.86 | Tracking state: 2
+Frames: 7530 | Processing FPS: 16.91 | Tracking state: 2
+Frames: 7560 | Processing FPS: 16.92 | Tracking state: 2
+Frames: 7590 | Processing FPS: 16.85 | Tracking state: 2
+Frames: 7620 | Processing FPS: 16.52 | Tracking state: 2
+Frames: 7650 | Processing FPS: 16.34 | Tracking state: 2
+Frames: 7680 | Processing FPS: 16.41 | Tracking state: 2
+Frames: 7710 | Processing FPS: 16.44 | Tracking state: 2
+Frames: 7740 | Processing FPS: 16.39 | Tracking state: 2
+Frames: 7770 | Processing FPS: 16.38 | Tracking state: 2
+Frames: 7800 | Processing FPS: 16.36 | Tracking state: 2
+Frames: 7830 | Processing FPS: 16.83 | Tracking state: 2
+Frames: 7860 | Processing FPS: 16.82 | Tracking state: 2
+Frames: 7890 | Processing FPS: 16.25 | Tracking state: 2
+Frames: 7920 | Processing FPS: 16.41 | Tracking state: 2
+Frames: 7950 | Processing FPS: 16.32 | Tracking state: 2
+Frames: 7980 | Processing FPS: 16.75 | Tracking state: 2
+Frames: 8010 | Processing FPS: 16.92 | Tracking state: 2
+Frames: 8040 | Processing FPS: 16.96 | Tracking state: 2
+Frames: 8070 | Processing FPS: 16.98 | Tracking state: 2
+Frames: 8100 | Processing FPS: 16.87 | Tracking state: 2
+Frames: 8130 | Processing FPS: 17.06 | Tracking state: 2
+Frames: 8160 | Processing FPS: 16.89 | Tracking state: 2
+Frames: 8190 | Processing FPS: 16.99 | Tracking state: 2
+Frames: 8220 | Processing FPS: 17.03 | Tracking state: 2
+Frames: 8250 | Processing FPS: 16.47 | Tracking state: 2
+Frames: 8280 | Processing FPS: 16.30 | Tracking state: 2
+Frames: 8310 | Processing FPS: 16.41 | Tracking state: 2
+Frames: 8340 | Processing FPS: 16.36 | Tracking state: 2
+Frames: 8370 | Processing FPS: 16.31 | Tracking state: 2
+Frames: 8400 | Processing FPS: 16.34 | Tracking state: 2
+Frames: 8430 | Processing FPS: 16.51 | Tracking state: 2
+Frames: 8460 | Processing FPS: 17.03 | Tracking state: 2
+Frames: 8490 | Processing FPS: 17.07 | Tracking state: 2
+Frames: 8520 | Processing FPS: 17.02 | Tracking state: 2
+Frames: 8550 | Processing FPS: 16.95 | Tracking state: 2
+Frames: 8580 | Processing FPS: 16.97 | Tracking state: 2
+Frames: 8610 | Processing FPS: 16.92 | Tracking state: 2
+Frames: 8640 | Processing FPS: 16.97 | Tracking state: 2
+Frames: 8670 | Processing FPS: 16.86 | Tracking state: 2
+Frames: 8700 | Processing FPS: 16.97 | Tracking state: 2
+Frames: 8730 | Processing FPS: 16.93 | Tracking state: 2
+Frames: 8760 | Processing FPS: 16.92 | Tracking state: 2
+Frames: 8790 | Processing FPS: 16.91 | Tracking state: 2
+Frames: 8820 | Processing FPS: 17.00 | Tracking state: 2
+Frames: 8850 | Processing FPS: 16.91 | Tracking state: 2
+Frames: 8880 | Processing FPS: 16.92 | Tracking state: 2
+Frames: 8910 | Processing FPS: 16.83 | Tracking state: 2
+Frames: 8940 | Processing FPS: 16.96 | Tracking state: 2
+Frames: 8970 | Processing FPS: 17.02 | Tracking state: 2
+Frames: 9000 | Processing FPS: 16.92 | Tracking state: 2
+Frames: 9030 | Processing FPS: 16.95 | Tracking state: 2
+Frames: 9060 | Processing FPS: 17.00 | Tracking state: 2
+Frames: 9090 | Processing FPS: 16.99 | Tracking state: 2
+Frames: 9120 | Processing FPS: 16.96 | Tracking state: 2
+Frames: 9150 | Processing FPS: 16.91 | Tracking state: 2
+Frames: 9180 | Processing FPS: 16.91 | Tracking state: 2
+Frames: 9210 | Processing FPS: 16.86 | Tracking state: 2
+Frames: 9240 | Processing FPS: 16.92 | Tracking state: 2
+Frames: 9270 | Processing FPS: 16.96 | Tracking state: 2
+Frames: 9300 | Processing FPS: 16.98 | Tracking state: 2
+Frames: 9330 | Processing FPS: 16.90 | Tracking state: 2
+Frames: 9360 | Processing FPS: 16.85 | Tracking state: 2
+Frames: 9390 | Processing FPS: 17.03 | Tracking state: 2
+Frames: 9420 | Processing FPS: 17.03 | Tracking state: 2
+Frames: 9450 | Processing FPS: 16.94 | Tracking state: 2
+Frames: 9480 | Processing FPS: 16.99 | Tracking state: 2
+Frames: 9510 | Processing FPS: 16.99 | Tracking state: 2
+Frames: 9540 | Processing FPS: 16.98 | Tracking state: 2
+Frames: 9570 | Processing FPS: 17.00 | Tracking state: 2
+Frames: 9600 | Processing FPS: 16.93 | Tracking state: 2
+Frames: 9630 | Processing FPS: 16.93 | Tracking state: 2
+Frames: 9660 | Processing FPS: 17.02 | Tracking state: 2
+Frames: 9690 | Processing FPS: 16.86 | Tracking state: 2
+Frames: 9720 | Processing FPS: 16.79 | Tracking state: 2
+Frames: 9750 | Processing FPS: 16.85 | Tracking state: 2
+Frames: 9780 | Processing FPS: 16.95 | Tracking state: 2
+Frames: 9810 | Processing FPS: 16.78 | Tracking state: 2
+Frames: 9840 | Processing FPS: 16.82 | Tracking state: 2
+Frames: 9870 | Processing FPS: 16.90 | Tracking state: 2
+Frames: 9900 | Processing FPS: 16.93 | Tracking state: 2
+Frames: 9930 | Processing FPS: 15.02 | Tracking state: 2
+Frames: 9960 | Processing FPS: 14.48 | Tracking state: 2
+Frames: 9990 | Processing FPS: 14.50 | Tracking state: 2
+Frames: 10020 | Processing FPS: 15.33 | Tracking state: 2
+Frames: 10050 | Processing FPS: 16.74 | Tracking state: 2
+Frames: 10080 | Processing FPS: 15.40 | Tracking state: 2
+Frames: 10110 | Processing FPS: 16.79 | Tracking state: 2
+Frames: 10140 | Processing FPS: 16.86 | Tracking state: 2
+Frames: 10170 | Processing FPS: 16.65 | Tracking state: 2
+Frames: 10200 | Processing FPS: 16.67 | Tracking state: 2
+Frames: 10230 | Processing FPS: 16.63 | Tracking state: 2
+Frames: 10260 | Processing FPS: 15.74 | Tracking state: 2
+Frames: 10290 | Processing FPS: 17.21 | Tracking state: 2
+Frames: 10320 | Processing FPS: 17.36 | Tracking state: 2
+Frames: 10350 | Processing FPS: 17.22 | Tracking state: 2
+Frames: 10380 | Processing FPS: 17.28 | Tracking state: 2
+Frames: 10410 | Processing FPS: 17.30 | Tracking state: 2
+Frames: 10440 | Processing FPS: 17.29 | Tracking state: 2
+Frames: 10470 | Processing FPS: 17.22 | Tracking state: 2
+Frames: 10500 | Processing FPS: 17.28 | Tracking state: 2
+Frames: 10530 | Processing FPS: 17.28 | Tracking state: 2
+Frames: 10560 | Processing FPS: 17.23 | Tracking state: 2
+Frames: 10590 | Processing FPS: 17.19 | Tracking state: 2
+Frames: 10620 | Processing FPS: 17.23 | Tracking state: 2
+Frames: 10650 | Processing FPS: 17.17 | Tracking state: 2
+Frames: 10680 | Processing FPS: 17.23 | Tracking state: 2
+Frames: 10710 | Processing FPS: 15.85 | Tracking state: 2
+Frames: 10740 | Processing FPS: 17.16 | Tracking state: 2
+Frames: 10770 | Processing FPS: 17.21 | Tracking state: 2
+Frames: 10800 | Processing FPS: 17.27 | Tracking state: 2
+Frames: 10830 | Processing FPS: 17.33 | Tracking state: 2
+Frames: 10860 | Processing FPS: 17.18 | Tracking state: 2
+Frames: 10890 | Processing FPS: 17.19 | Tracking state: 2
+Frames: 10920 | Processing FPS: 17.21 | Tracking state: 2
+Frames: 10950 | Processing FPS: 17.25 | Tracking state: 2
+Frames: 10980 | Processing FPS: 17.16 | Tracking state: 2
+Frames: 11010 | Processing FPS: 17.21 | Tracking state: 2
+Frames: 11040 | Processing FPS: 16.96 | Tracking state: 2
+Frames: 11070 | Processing FPS: 16.46 | Tracking state: 2
+Frames: 11100 | Processing FPS: 16.61 | Tracking state: 2
+Frames: 11130 | Processing FPS: 16.46 | Tracking state: 2
+Frames: 11160 | Processing FPS: 16.68 | Tracking state: 2
+Frames: 11190 | Processing FPS: 16.66 | Tracking state: 2
+Frames: 11220 | Processing FPS: 17.22 | Tracking state: 2
+Frames: 11250 | Processing FPS: 17.10 | Tracking state: 2
+Frames: 11280 | Processing FPS: 17.26 | Tracking state: 2
+Frames: 11310 | Processing FPS: 17.38 | Tracking state: 2
+Frames: 11340 | Processing FPS: 16.41 | Tracking state: 2
+Frames: 11370 | Processing FPS: 15.63 | Tracking state: 2
+Frames: 11400 | Processing FPS: 15.49 | Tracking state: 2
+Frames: 11430 | Processing FPS: 17.38 | Tracking state: 2
+Frames: 11460 | Processing FPS: 18.65 | Tracking state: 2
+Frames: 11490 | Processing FPS: 18.59 | Tracking state: 2
+Frames: 11520 | Processing FPS: 17.08 | Tracking state: 2
+Frames: 11550 | Processing FPS: 17.51 | Tracking state: 2
+Frames: 11580 | Processing FPS: 17.50 | Tracking state: 2
+Frames: 11610 | Processing FPS: 17.50 | Tracking state: 2
+Frames: 11640 | Processing FPS: 17.50 | Tracking state: 2
+Frames: 11670 | Processing FPS: 17.52 | Tracking state: 2
+Frames: 11700 | Processing FPS: 17.53 | Tracking state: 2
+Frames: 11730 | Processing FPS: 17.54 | Tracking state: 2
+Frames: 11760 | Processing FPS: 17.47 | Tracking state: 2
+Frames: 11790 | Processing FPS: 17.41 | Tracking state: 2
+Frames: 11820 | Processing FPS: 17.02 | Tracking state: 2
+Frames: 11850 | Processing FPS: 16.91 | Tracking state: 2
+Frames: 11880 | Processing FPS: 15.64 | Tracking state: 2
+Frames: 11910 | Processing FPS: 16.67 | Tracking state: 2
+Frames: 11940 | Processing FPS: 16.74 | Tracking state: 2
+Frames: 11970 | Processing FPS: 16.58 | Tracking state: 2
+Frames: 12000 | Processing FPS: 16.92 | Tracking state: 2
+Frames: 12030 | Processing FPS: 17.17 | Tracking state: 2
+Frames: 12060 | Processing FPS: 17.13 | Tracking state: 2
+Frames: 12090 | Processing FPS: 17.14 | Tracking state: 2
+Frames: 12120 | Processing FPS: 17.10 | Tracking state: 2
+Frames: 12150 | Processing FPS: 17.15 | Tracking state: 2
+Frames: 12180 | Processing FPS: 17.21 | Tracking state: 2
+Frames: 12210 | Processing FPS: 17.09 | Tracking state: 2
+Frames: 12240 | Processing FPS: 17.14 | Tracking state: 2
+Frames: 12270 | Processing FPS: 17.10 | Tracking state: 2
+Frames: 12300 | Processing FPS: 17.22 | Tracking state: 2
+Frames: 12330 | Processing FPS: 17.12 | Tracking state: 2
+Frames: 12360 | Processing FPS: 17.14 | Tracking state: 2
+Frames: 12390 | Processing FPS: 17.15 | Tracking state: 2
+Frames: 12420 | Processing FPS: 17.19 | Tracking state: 2
+Frames: 12450 | Processing FPS: 17.08 | Tracking state: 2
+Frames: 12480 | Processing FPS: 17.14 | Tracking state: 2
+Frames: 12510 | Processing FPS: 17.14 | Tracking state: 2
+Frames: 12540 | Processing FPS: 17.15 | Tracking state: 2
+Frames: 12570 | Processing FPS: 17.18 | Tracking state: 2
+Frames: 12600 | Processing FPS: 17.05 | Tracking state: 2
+Frames: 12630 | Processing FPS: 16.99 | Tracking state: 2
+Frames: 12660 | Processing FPS: 17.14 | Tracking state: 2
+Frames: 12690 | Processing FPS: 17.10 | Tracking state: 2
+Frames: 12720 | Processing FPS: 17.05 | Tracking state: 2
+Frames: 12750 | Processing FPS: 17.39 | Tracking state: 2
+Frames: 12780 | Processing FPS: 17.28 | Tracking state: 2
+Frames: 12810 | Processing FPS: 17.39 | Tracking state: 2
+Frames: 12840 | Processing FPS: 16.15 | Tracking state: 2
+Frames: 12870 | Processing FPS: 17.19 | Tracking state: 2
+Frames: 12900 | Processing FPS: 17.30 | Tracking state: 2
+Frames: 12930 | Processing FPS: 17.26 | Tracking state: 2
+Frames: 12960 | Processing FPS: 17.33 | Tracking state: 2
+Frames: 12990 | Processing FPS: 17.37 | Tracking state: 2
+Frames: 13020 | Processing FPS: 17.08 | Tracking state: 2
+Frames: 13050 | Processing FPS: 16.94 | Tracking state: 2
+Frames: 13080 | Processing FPS: 16.98 | Tracking state: 2
+Frames: 13110 | Processing FPS: 16.65 | Tracking state: 2
+Frames: 13140 | Processing FPS: 16.68 | Tracking state: 2
+Frames: 13170 | Processing FPS: 16.68 | Tracking state: 2
+Frames: 13200 | Processing FPS: 16.65 | Tracking state: 2
+Frames: 13230 | Processing FPS: 16.69 | Tracking state: 2
+Frames: 13260 | Processing FPS: 16.81 | Tracking state: 2
+Frames: 13290 | Processing FPS: 16.70 | Tracking state: 2
+Frames: 13320 | Processing FPS: 16.65 | Tracking state: 2
+Frames: 13350 | Processing FPS: 17.38 | Tracking state: 2
+Frames: 13380 | Processing FPS: 17.08 | Tracking state: 2
+Frames: 13410 | Processing FPS: 16.68 | Tracking state: 2
+Frames: 13440 | Processing FPS: 16.78 | Tracking state: 2
+Frames: 13470 | Processing FPS: 16.76 | Tracking state: 2
+Frames: 13500 | Processing FPS: 16.76 | Tracking state: 2
+Frames: 13530 | Processing FPS: 16.83 | Tracking state: 2
+Frames: 13560 | Processing FPS: 16.88 | Tracking state: 2
+Frames: 13590 | Processing FPS: 16.68 | Tracking state: 2
+Frames: 13620 | Processing FPS: 17.10 | Tracking state: 2
+Frames: 13650 | Processing FPS: 17.40 | Tracking state: 2
+Frames: 13680 | Processing FPS: 17.45 | Tracking state: 2
+Frames: 13710 | Processing FPS: 17.51 | Tracking state: 2
+Frames: 13740 | Processing FPS: 17.42 | Tracking state: 2
+Frames: 13770 | Processing FPS: 17.39 | Tracking state: 2
+Frames: 13800 | Processing FPS: 17.37 | Tracking state: 2
+Frames: 13830 | Processing FPS: 17.36 | Tracking state: 2
+Frames: 13860 | Processing FPS: 17.36 | Tracking state: 2
+Frames: 13890 | Processing FPS: 17.45 | Tracking state: 2
+Frames: 13920 | Processing FPS: 17.35 | Tracking state: 2
+Frames: 13950 | Processing FPS: 17.35 | Tracking state: 2
+Frames: 13980 | Processing FPS: 17.18 | Tracking state: 2
+Frames: 14010 | Processing FPS: 17.39 | Tracking state: 2
+Frames: 14040 | Processing FPS: 17.39 | Tracking state: 2
+Frames: 14070 | Processing FPS: 17.30 | Tracking state: 2
+Frames: 14100 | Processing FPS: 17.34 | Tracking state: 2
+Frames: 14130 | Processing FPS: 17.45 | Tracking state: 2
+Frames: 14160 | Processing FPS: 17.40 | Tracking state: 2
+Frames: 14190 | Processing FPS: 17.37 | Tracking state: 2
+Frames: 14220 | Processing FPS: 17.38 | Tracking state: 2
+Frames: 14250 | Processing FPS: 17.35 | Tracking state: 2
+Frames: 14280 | Processing FPS: 17.47 | Tracking state: 2
+Frames: 14310 | Processing FPS: 17.35 | Tracking state: 2
+Frames: 14340 | Processing FPS: 17.11 | Tracking state: 2
+Frames: 14370 | Processing FPS: 17.30 | Tracking state: 2
+Frames: 14400 | Processing FPS: 17.20 | Tracking state: 2
+Frames: 14430 | Processing FPS: 17.21 | Tracking state: 2
+Frames: 14460 | Processing FPS: 17.29 | Tracking state: 2
+Frames: 14490 | Processing FPS: 17.43 | Tracking state: 2
+Frames: 14520 | Processing FPS: 17.33 | Tracking state: 2
+Frames: 14550 | Processing FPS: 17.30 | Tracking state: 2
+Frames: 14580 | Processing FPS: 17.30 | Tracking state: 2
+Frames: 14610 | Processing FPS: 17.22 | Tracking state: 2
+Frames: 14640 | Processing FPS: 17.17 | Tracking state: 2
+Frames: 14670 | Processing FPS: 17.13 | Tracking state: 2
+Frames: 14700 | Processing FPS: 17.22 | Tracking state: 2
+Frames: 14730 | Processing FPS: 17.23 | Tracking state: 2
+Frames: 14760 | Processing FPS: 17.24 | Tracking state: 2
+Frames: 14790 | Processing FPS: 17.11 | Tracking state: 2
+Frames: 14820 | Processing FPS: 17.28 | Tracking state: 2
+Frames: 14850 | Processing FPS: 17.18 | Tracking state: 2
+Frames: 14880 | Processing FPS: 17.34 | Tracking state: 2
+Frames: 14910 | Processing FPS: 17.21 | Tracking state: 2
+Frames: 14940 | Processing FPS: 17.15 | Tracking state: 2
+Frames: 14970 | Processing FPS: 17.25 | Tracking state: 2
+Frames: 15000 | Processing FPS: 17.13 | Tracking state: 2
+Frames: 15030 | Processing FPS: 17.16 | Tracking state: 2
+Frames: 15060 | Processing FPS: 17.12 | Tracking state: 2
+Frames: 15090 | Processing FPS: 17.17 | Tracking state: 2
+Frames: 15120 | Processing FPS: 17.30 | Tracking state: 2
+Frames: 15150 | Processing FPS: 17.26 | Tracking state: 2
+Frames: 15180 | Processing FPS: 17.22 | Tracking state: 2
+Frames: 15210 | Processing FPS: 17.15 | Tracking state: 2
+Frames: 15240 | Processing FPS: 17.20 | Tracking state: 2
+Frames: 15270 | Processing FPS: 17.22 | Tracking state: 2
+Frames: 15300 | Processing FPS: 17.26 | Tracking state: 2
+Frames: 15330 | Processing FPS: 17.23 | Tracking state: 2
+Frames: 15360 | Processing FPS: 17.28 | Tracking state: 2
+Frames: 15390 | Processing FPS: 17.14 | Tracking state: 2
+Frames: 15420 | Processing FPS: 17.26 | Tracking state: 2
+Frames: 15450 | Processing FPS: 17.31 | Tracking state: 2
+Frames: 15480 | Processing FPS: 17.09 | Tracking state: 2
+Frames: 15510 | Processing FPS: 17.16 | Tracking state: 2
+Frames: 15540 | Processing FPS: 17.15 | Tracking state: 2
+Frames: 15570 | Processing FPS: 17.38 | Tracking state: 2
+Frames: 15600 | Processing FPS: 17.29 | Tracking state: 2
+Frames: 15630 | Processing FPS: 17.28 | Tracking state: 2
+Frames: 15660 | Processing FPS: 17.20 | Tracking state: 2
+Frames: 15690 | Processing FPS: 17.20 | Tracking state: 2
+Frames: 15720 | Processing FPS: 17.22 | Tracking state: 2
+Frames: 15750 | Processing FPS: 17.36 | Tracking state: 2
+Frames: 15780 | Processing FPS: 17.30 | Tracking state: 2
+Frames: 15810 | Processing FPS: 17.33 | Tracking state: 2
+Frames: 15840 | Processing FPS: 17.09 | Tracking state: 2
+Frames: 15870 | Processing FPS: 16.72 | Tracking state: 2
+Frames: 15900 | Processing FPS: 17.23 | Tracking state: 2
+Frames: 15930 | Processing FPS: 17.23 | Tracking state: 2
+Frames: 15960 | Processing FPS: 17.23 | Tracking state: 2
+Frames: 15990 | Processing FPS: 17.33 | Tracking state: 2
+Frames: 16020 | Processing FPS: 16.69 | Tracking state: 2
+Frames: 16050 | Processing FPS: 16.80 | Tracking state: 2
+Frames: 16080 | Processing FPS: 16.81 | Tracking state: 2
+Frames: 16110 | Processing FPS: 16.70 | Tracking state: 2
+Frames: 16140 | Processing FPS: 16.74 | Tracking state: 2
+Frames: 16170 | Processing FPS: 16.71 | Tracking state: 2
+Frames: 16200 | Processing FPS: 16.75 | Tracking state: 2
+Frames: 16230 | Processing FPS: 16.74 | Tracking state: 2
+Frames: 16260 | Processing FPS: 16.69 | Tracking state: 2
+Frames: 16290 | Processing FPS: 16.77 | Tracking state: 2
+Frames: 16320 | Processing FPS: 16.75 | Tracking state: 2
+Frames: 16350 | Processing FPS: 16.74 | Tracking state: 2
+Frames: 16380 | Processing FPS: 16.70 | Tracking state: 2
+Frames: 16410 | Processing FPS: 16.70 | Tracking state: 2
+Frames: 16440 | Processing FPS: 16.74 | Tracking state: 2
+Frames: 16470 | Processing FPS: 16.84 | Tracking state: 2
+Frames: 16500 | Processing FPS: 17.24 | Tracking state: 2
+Frames: 16530 | Processing FPS: 17.21 | Tracking state: 2
+Frames: 16560 | Processing FPS: 17.24 | Tracking state: 2
+Frames: 16590 | Processing FPS: 17.17 | Tracking state: 2
+Frames: 16620 | Processing FPS: 17.29 | Tracking state: 2
+Frames: 16650 | Processing FPS: 17.20 | Tracking state: 2
+Frames: 16680 | Processing FPS: 17.25 | Tracking state: 2
+Frames: 16710 | Processing FPS: 17.09 | Tracking state: 2
+Frames: 16740 | Processing FPS: 17.32 | Tracking state: 2
+Frames: 16770 | Processing FPS: 17.31 | Tracking state: 2
+Frames: 16800 | Processing FPS: 17.23 | Tracking state: 2
+Frames: 16830 | Processing FPS: 17.15 | Tracking state: 2
+Frames: 16860 | Processing FPS: 17.23 | Tracking state: 2
+Frames: 16890 | Processing FPS: 16.81 | Tracking state: 2
+Frames: 16920 | Processing FPS: 17.17 | Tracking state: 2
+Frames: 16950 | Processing FPS: 17.26 | Tracking state: 2
+Frames: 16980 | Processing FPS: 17.20 | Tracking state: 2
+Frames: 17010 | Processing FPS: 17.25 | Tracking state: 2
+Frames: 17040 | Processing FPS: 17.28 | Tracking state: 2
+Frames: 17070 | Processing FPS: 17.31 | Tracking state: 2
+Frames: 17100 | Processing FPS: 17.25 | Tracking state: 2
+Frames: 17130 | Processing FPS: 17.01 | Tracking state: 2
+Frames: 17160 | Processing FPS: 16.54 | Tracking state: 2
+Frames: 17190 | Processing FPS: 16.68 | Tracking state: 2
+Frames: 17220 | Processing FPS: 16.72 | Tracking state: 2
+Frames: 17250 | Processing FPS: 17.24 | Tracking state: 2
+Frames: 17280 | Processing FPS: 17.32 | Tracking state: 2
+Frames: 17310 | Processing FPS: 17.27 | Tracking state: 2
+Frames: 17340 | Processing FPS: 17.27 | Tracking state: 2
+Frames: 17370 | Processing FPS: 17.32 | Tracking state: 2
+Frames: 17400 | Processing FPS: 17.28 | Tracking state: 2
+Frames: 17430 | Processing FPS: 16.98 | Tracking state: 2
+Frames: 17460 | Processing FPS: 16.64 | Tracking state: 2
+Frames: 17490 | Processing FPS: 15.20 | Tracking state: 2
+Frames: 17520 | Processing FPS: 16.12 | Tracking state: 2
+Frames: 17550 | Processing FPS: 16.35 | Tracking state: 2
+Frames: 17580 | Processing FPS: 15.99 | Tracking state: 2
+Frames: 17610 | Processing FPS: 15.77 | Tracking state: 2
+Frames: 17640 | Processing FPS: 15.96 | Tracking state: 2
+Frames: 17670 | Processing FPS: 16.59 | Tracking state: 2
+Frames: 17700 | Processing FPS: 17.07 | Tracking state: 2
+Frames: 17730 | Processing FPS: 16.25 | Tracking state: 2
+Frames: 17760 | Processing FPS: 17.46 | Tracking state: 2
+Frames: 17790 | Processing FPS: 17.64 | Tracking state: 2
+Frames: 17820 | Processing FPS: 17.71 | Tracking state: 2
+Frames: 17850 | Processing FPS: 17.71 | Tracking state: 2
